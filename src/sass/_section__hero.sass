@@ -1,0 +1,194 @@
+.hero
+	width: 100%
+	height: 641px
+	position: relative
+	overflow: hidden
+
+	@media screen and (max-width: 425px)
+		// overflow: visible
+		height: 740px
+
+	.hero__content
+		width: 1200px
+		margin: 0 auto
+		left: 0
+		right: 0
+		position: absolute
+		z-index: 998
+		margin-top: 150px
+		display: flex
+		flex-direction: row
+
+		@media screen and (max-width: 1201px)
+			width: 90%
+
+		@media screen and (max-width: 425px)
+			flex-direction: column
+			margin-top: 100px
+
+		.content__left
+			width: 50%
+
+			@media screen and (max-width: 425px)
+				width: 100%
+
+			.heading
+				margin: 50px 0 8px 0
+
+				@media screen and (max-width: 425px)
+					text-align: center
+
+				h1
+					font-family: 'Poppins', sans-serif
+					font-weight: 600 // semibold
+					line-height: 130%
+					font-size: 40px
+					color: #414049
+					text-transform: capitalize
+
+					@media screen and (max-width: 425px)
+						font-size: 24px
+
+					span
+						color: #4BD1A0
+            
+			.description
+				width: 400px
+				margin: 0 0 45px 0
+
+				@media screen and (max-width: 425px)
+					width: 100%
+					text-align: center
+          
+				p
+					font-family: 'Raleway', sans-serif
+					font-style: normal
+					font-weight: 500
+					font-size: 15px
+					color: #727080
+					line-height: 150%
+
+					@media screen and (max-width: 425px)
+						font-size: 12px
+            
+			form
+				.form
+					display: flex
+					flex-direction: row
+
+					@media screen and (max-width: 1100px)
+						flex-direction: column
+            
+					@media screen and (max-width: 425px)
+						width: 100%
+            
+					.form-input
+						position: relative
+						display: flex
+						flex-direction: row
+						margin-right: 15px
+						margin-bottom: 15px
+
+						@media screen and (max-width: 425px)
+							margin-right: 0
+              
+						.input-icon
+							width: 45px
+							height: 45px
+							display: flex
+							justify-content: center
+							align-items: center
+							border: 1px solid #ccc
+							background: white
+							border-top-left-radius: 3px
+							border-bottom-left-radius: 3px
+              
+						input[type="text"]
+							display: inline-block
+							border: 1px solid #ccc
+							border-top-right-radius: 3px
+							border-bottom-right-radius: 3px
+							margin-left: -1px
+							padding-left: 20px
+							width: calc(280px - 45px)
+							font-family: 'Open Sans', sans-serif
+							font-size: 12px
+							font-weight: bold
+							color: #B8B8B8
+
+							&:focus
+								outline: none
+                
+							&::placeholder
+								color: #B8B8B8
+                
+							@media screen and (max-width: 425px)
+								width: 100%
+                
+					button[type="submit"]
+						width: 175px
+						height: 45px
+						background-color: #3447F7
+						border-radius: 3px
+						border: none
+						color: white
+						font-family: 'Open Sans', sans-serif
+						font-size: 15px
+						font-weight: 700
+						cursor: pointer
+
+						@media screen and (max-width: 1100px)
+							width: 280px
+              
+						@media screen and (max-width: 425px)
+							width: 100%
+              
+		.content__right
+			width: 50%
+
+			@media screen and (max-width: 425px)
+				width: 100%
+        
+			.box
+				margin: 20px 0 0 -110px
+
+				@media screen and (max-width: 1024px)
+					margin-left: -25px
+					display: block
+          
+				@media screen and (max-width: 800px)
+					margin-left: -35px
+					display: block
+          
+				@media screen and (max-width: 425px)
+					margin-left: -90px
+					display: block
+          
+				img
+					width: 800px
+					vertical-align: bottom
+
+					@media screen and (max-width: 425px)
+						width: 100%
+						height: auto
+
+			// .hero-image
+			// 	margin: 80px 0 0 -140px
+
+			// 	@media screen and (max-width: 1024px)
+			// 		display: none
+          
+			// 	@media screen and (max-width: 800px)
+			// 		display: none
+          
+			// 	@media screen and (max-width: 425px)
+			// 		display: none
+          
+			// 	img
+			// 		width: 676px
+			// 		height: 456px
+			// 		vertical-align: bottom
+
+			// 		@media screen and (max-width: 425px)
+			// 			width: 100%
+			// 			height: auto

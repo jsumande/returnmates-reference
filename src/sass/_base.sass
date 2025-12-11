@@ -1,0 +1,130 @@
+*
+  box-sizing: border-box
+  margin: 0
+  padding: 0
+
+html, body
+  width: 100%
+  overflow-x: hidden
+
+.is-hidden
+  display: none
+
+/* BUTTONS */
+a.button
+  display: inline-block
+  margin: 0 40px 0 0 !important
+  padding: 12px 28px
+  border-radius: 50px
+  font-family: 'Open Sans', sans-serif
+  font-size: 12px
+  font-weight: 700
+  color: white
+  text-decoration: none
+
+  &:last-of-type
+    margin: 0
+  
+  &.button-blue
+    border: 2px solid #3447F7
+    background-color: #3447F7
+    
+  &.button-outline
+    background: none
+    border: 2px solid white
+
+  &.button-has-icon
+    display: flex
+
+    img
+      width: 10px
+      margin: 0 0 0 5px
+
+  &.button-outline--blue
+    border: 2px solid #3447F7
+    color: #3447F7
+
+.dropdown
+  position: relative
+
+  .dropdown__content
+    width: 200px
+    position: absolute
+    background-color: white
+    border-radius: 4px
+    top: 55px
+    left: -75px
+
+    & > img
+      width: 20px
+      position: absolute
+      top: -20px
+      right: 20px
+
+    .dropdown__content__row
+      padding: 15px
+      border-bottom: 1px solid #DDDDDD
+
+      &:first-of-type
+        display: flex
+        align-items: center
+
+        img
+          margin: 0 15px 0 0
+
+        .user__info
+          span
+            display: block
+
+            &.user-fullname
+              font-family: 'Open Sans', sans-serif
+              font-weight: 700
+              font-size: 12px
+              color: black
+
+            &.user-email
+              font-family: 'Open Sans', sans-serif
+              font-weight: 400
+              font-size: 8px
+              color: #626262
+
+      &:nth-of-type(2)
+        font-family: 'Open Sans', sans-serif
+        font-weight: 400
+        font-size: 8px
+        display: flex
+        flex-direction: column
+
+        span
+          font-weight: 700
+          color: #626262
+          margin: 0 0 10px 0
+
+          b
+            color: #4BD1A0
+
+        a
+          margin: 0 0 10px 0
+          display: inline
+          text-decoration: none
+          color: #626262
+
+          &:last-of-type
+            margin: 0
+
+      &:last-of-type
+        border: none
+
+        a
+          font-family: 'Open Sans', sans-serif
+          font-weight: 400
+          font-size: 8px
+          color: #626262
+          text-decoration: none
+
+    
+
+
+
+
+

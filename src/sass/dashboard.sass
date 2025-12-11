@@ -1,0 +1,814 @@
+*
+  box-sizing: border-box
+  margin: 0
+  padding: 0
+
+body
+  background-color: #F7FAFC
+  position: relative
+
+// DESKTOP
+.dashboard
+  width: 100%
+  height: 100vh
+
+  @media screen and (max-width:425px)
+    display: none
+
+  .dashboard__container
+    width: 100%
+    height: 90%
+    display: flex
+    flex-direction: row
+    overflow-y: scroll
+
+    // SIDEBAR
+    .dashboard__sidebar
+      width: 400px
+      display: flex
+      flex-direction: column
+      background-color: #30404F
+      position: sticky
+      top: 0
+
+      // LOGO
+      .dashboard__logo
+        width: 170px
+        margin: 15px auto 60px auto
+
+        img
+          width: 100%
+          vertical-align: bottom
+
+      // NAVIGATION
+      .dashboard__nav
+        height: 100%
+
+        nav
+          a
+            width: 100%
+            display: flex
+            align-items: center
+            color: white
+            text-decoration: none
+            color: white
+            padding: 15px 50px
+            font-family: 'Raleway', sans-serif
+            font-weight: 700
+            font-size: 15px
+            transition: all ease-in-out .1s
+
+            @media screen and (max-width: 1024px)
+              padding: 15px 50px 15px 25px
+
+            &.active
+              background-color: #4BD1A0
+
+            &:hover
+              background-color: lighten(#4BD1A0, 5)
+
+            &:last-of-type
+              position: absolute
+              bottom: 0
+
+            img
+              margin-right: 15px
+              vertical-align: middle
+
+    // CONTENT
+    .dashboard__content
+      width: 100%
+      padding: 50px 25px
+      display: flex
+
+      @media screen and (max-width: 1024px)
+        flex-direction: column
+
+      .container,
+      .container__column
+        width: 100%
+        height: 100%
+        background-color: white
+        border-radius: 20px
+        border: 1px solid #E3E3E3
+        box-shadow: 0 4px 11px rgba(0,0,0, 5%)
+        padding: 50px
+
+        @media screen and (max-width: 1024px)
+          height: auto
+
+        .heading
+          margin-bottom: 30px
+
+          h1
+            font-family: 'Open Sans', sans-serif
+            font-weight: 600
+            font-size: 25px
+            color: #2B2C43
+
+        .table
+          table
+            font-family: arial, sans-serif
+            border-collapse: collapse
+            width: 100%
+
+            tr
+              &:nth-child(even)
+                background-color: #F4F4F4
+              th
+                font-size: 12px
+              td
+                font-size: 10px
+              th,
+              td
+                font-family: 'Open Sans', sans-serif
+                font-weight: 600
+                // border: 1px solid #dddddd
+                text-align: left
+                padding: 8px
+
+        .form
+          display: grid
+          grid-template-columns: auto auto
+          grid-column-gap: 15px
+
+          @media screen and (max-width: 1024px)
+            grid-template-columns: auto
+
+          &.uneven--grid
+            grid-template-columns: 60% 40% !important
+            
+          .form__column
+            .field
+              margin-bottom: 15px
+
+              .field-group
+                display: block
+
+              label
+                display: block
+                font-family: 'Open Sans', sans-serif
+                font-weight: 600
+                font-size: 12px
+                color: #626374
+                margin-bottom: 10px
+                
+              input[type="text"],
+              input[type="email"]
+                background-color: #F7F7F9
+                border: none
+                border-radius: 10px
+                padding: 15px
+                font-family: 'Open Sans', sans-serif
+                font-weight: 600
+                font-size: 12px
+                margin-bottom: 5px
+                &:focus
+                  outline: none
+                &::placeholder
+                  color: #BFBFBF
+
+              a
+                display: block
+                color: #3447F7
+                text-decoration: none
+                font-family: 'Open Sans', sans-serif
+                font-weight: 600
+                font-size: 12px
+
+              input[type="submit"]
+                background-color: #3447F7
+                border: none
+                color: white
+                font-family: 'Roboto', sans-serif
+                font-weight: 700
+                font-size: 12px
+                padding: 10px
+                border-radius: 10px
+                cursor: pointer
+                float: right
+
+              &.field--medium
+                input[type="text"],
+                input[type="email"]
+                  width: 300px
+              &.field--block
+                input[type="text"],
+                input[type="email"]
+                  width: 100%
+              &.field--medium
+              &.field--block
+                a
+                  display: block
+                  color: #3447F7
+                  text-decoration: none
+                  font-family: 'Open Sans', sans-serif
+                  font-weight: 600
+                  font-size: 12px
+
+            // CHANGE SUBSCRIPTION PAGE
+            .switch
+              width: auto
+              margin: 0 auto 20px auto
+              display: inline-block
+              background-color: #EDEDED
+              border-radius: 100px
+              padding: 3px
+              input[type="radio"]
+                display: none
+                &:checked+label
+                  background-color: white
+                  border-radius: 100px
+                  & > span:last-of-type
+                    color: #F5962A
+              label
+                display: inline-block
+                cursor: pointer
+                text-align: center
+                padding: 5px 40px
+                span
+                  display: block
+                  font-family: 'Open Sans', sans-serif
+                  font-weight: 600
+                  font-size: 12px
+                  color: #258C91
+                  &:last-of-type
+                    font-family: 'Open Sans', sans-serif
+                    font-weight: 400
+                    font-size: 10px
+
+            .subscription__banner
+              border: 1px solid #EBEDEE
+              border-radius: 20px
+              padding: 10px
+              display: flex
+              justify-content: space-between
+              .checklist
+                display: flex
+                justify-content: center
+                align-items: center
+                padding: 25px
+                ul
+                  list-style-type: none
+                  li
+                    margin-bottom: 25px
+                    font-family: 'Roboto', sans-serif
+                    font-weight: 400
+                    font-size: 12px
+                    color: #BFBFBF
+                    img
+                      margin-right: 15px
+              .banner
+                width: 277px
+                height: auto
+                border-top-right-radius: 20px
+                border-bottom-right-radius: 20px
+                border-bottom-left-radius: 20px
+                background-color: #2BA3A0
+                background-image: url('../img/subscription-vector.png')
+                display: flex
+                flex-direction: column
+                justify-content: center
+                align-items: center
+                .subscription-price
+                  span
+                    vertical-align: middle
+                    &:first-of-type
+                      font-family: 'Poppins', sans-serif
+                      font-weight: 600
+                      font-size: 40px
+                      color: white
+                      margin-right: 5px
+                    &:last-of-type
+                      font-family: 'Roboto', sans-serif
+                      font-weight: 700
+                      font-size: 12px
+                      color: #FFBC70
+                .subscription-type
+                  margin-bottom: 30px
+                  span
+                    font-family: 'Poppins', sans-serif
+                    font-weight: 500
+                    font-size: 17px
+                    color: white
+                a.select-plan
+                  padding: 10px 30px
+                  border-radius: 100px
+                  background-color: #3447F7
+                  font-family: 'Open Sans', sans-serif
+                  font-weight: 600
+                  font-size: 12px
+                  color: white
+                  text-decoration: none
+            .frequent-question
+              &:first-of-type
+                margin-top: 75px
+                margin-bottom: 30px
+
+              span
+                font-family: 'Open Sans', sans-serif
+                font-weight: 600
+                font-size: 12px
+                display: block
+                color: #989898
+
+                &:first-of-type
+                  color: #626374                  
+
+      .container__column
+        margin-right: 15px
+
+        &:first-of-type
+          width: 55%
+          @media screen and (max-width: 1024px)
+            margin-bottom: 20px
+            width: 100%
+
+        &:last-of-type
+          width: 65%
+          height: fit-content
+
+          @media screen and (max-width: 1024px)
+            width: 100%
+
+        .subscription
+          span
+            display: block
+            font-family: 'Open Sans', sans-serif
+            font-weight: 600
+            font-size: 12px
+            color: #626374
+            margin-bottom: 10px
+
+          a
+            display: inline-block
+            color: #3447F7
+            text-decoration: none
+            font-family: 'Open Sans', sans-serif
+            font-weight: 600
+            font-size: 12px
+            margin: 15px 0 0 15px
+
+          .need-to-know
+            margin: 25px 0
+
+            & > span
+              color: #989898
+              &:first-of-type
+                color: #626374
+
+        .wallet,
+        .current-subscription
+          display: flex
+          justify-content: space-between
+          background-color: #F7F7FA
+          border: 1px solid #F3F3F3
+          padding: 20px
+          border-radius: 10px
+
+          div
+            span
+              display: block
+
+              &:first-of-type
+                font-family: 'Open Sans', sans-serif
+                font-weight: 700
+                font-size: 20px
+                color: #258C91
+
+              &:nth-of-type(2)
+                font-family: 'Open Sans', sans-serif
+                font-weight: 600
+                font-size: 12px
+                color: #626374
+
+          & > span
+            font-family: 'Open Sans', sans-serif
+            font-weight: 700
+            font-size: 25px
+            color: #30404F
+            margin-bottom: 30px
+                
+        .rewards
+          .rewards__heading
+            text-align: center
+            margin-bottom: 35px
+
+            img
+              margin-bottom: 25px
+
+            span
+              display: block
+
+              &:first-of-type
+                font-family: 'Open Sans', sans-serif
+                font-weight: 600
+                font-size: 25px
+                color: #258C91
+                margin-bottom: 10px
+
+              &:last-of-type
+                font-family: 'Open Sans', sans-serif
+                font-weight: 400
+                font-size: 12px
+                color: #626374
+
+          .input__group
+            display: flex
+
+          .input__group--other
+            display: grid
+            grid-template-columns: auto auto auto
+
+            input[type="text"]
+              &::placeholder
+                color: #30404F !important
+
+            input[type="submit"].gray
+              background-color: #F7F7F7
+              border: 1px solid #BFBFBF
+              color: #4BD1A0
+
+          .input__group,            
+          .input__group--other
+            align-items: center
+
+            span
+              font-family: 'Open Sans', sans-serif
+              font-weight: 600
+              font-size: 12px
+              color: #4BD1A0
+
+            input[type="text"]
+              border: 1px solid #BFBFBF
+              border-top-left-radius: 5px
+              border-bottom-left-radius: 5px
+              font-family: 'Open Sans', sans-serif
+              font-weight: 600
+              font-size: 12px
+              padding: 10px
+              width: 100%
+              &::placeholder
+                color: #BFBFBF
+              &:focus
+                outline: none
+            input[type="submit"]
+              font-family: 'Open Sans', sans-serif
+              font-weight: 600
+              font-size: 12px
+              color: white
+              background-color: #3447F7
+              border-radius: 5px
+              border: none
+              padding: 10px 40px
+              cursor: pointer
+
+          .separator
+            text-align: center
+            border-top: 1px solid #BFBFBF
+            margin: 30px 0 15px 0
+
+            span
+              top: -10px
+              position: relative
+              display: inline
+              background-color: white
+              padding: 0 15px
+              color: #BFBFBF
+              font-family: 'Open Sans', sans-serif
+              font-weight: 600
+              font-size: 12px
+
+  .dashboard__footer
+    width: 100%
+    height: 10%
+    padding: 0 30px
+    display: flex
+    align-items: center
+
+    span
+      font-family: 'Poppins', sans-serif
+      font-weight: 400
+      font-size: 12px
+      color: #BFBFBF
+      margin-right: 60px
+
+      b
+        color: #626374
+        @media screen and (max-width: 1024px)
+          display: block
+
+    nav
+      a
+        font-family: 'Raleway', sans-serif
+        font-weight: 500
+        font-size: 12px
+        text-decoration: none
+        margin-right: 50px
+        color: #626374
+
+// MOBILE
+.dashboard__mobile
+  padding: 0 20px 20px 20px
+  display: none
+
+  @media screen and (max-width: 425px)
+    display: block
+
+  // NAVBAR
+  .dashboard__mobile__navbar
+    width: 100%
+    display: flex
+    position: relative
+    justify-content: center
+    align-items: center
+    margin: 0 0 40px 0
+    
+    .dashboard__mobile__navbar--hamburger
+      display: inline-block
+      position: absolute
+      left: 20px
+      a
+        display: inline-block
+
+    .dashboard__mobile__navbar--logo
+      width: 120px
+      display: inline-block
+      a
+        img
+          width: 100%
+          vertical-align: bottom
+
+  // HEADING
+  .dashboard__mobile__heading
+    margin: 0 0 10px 0
+    h1
+      font-family: 'Poppins', sans-serif
+      font-weight: 600
+      font-size: 25px
+      color: #30404F
+
+  // CARD
+  .dashboard__mobile__card
+    background-color: white
+    border: 1px solid #eee
+    border-radius: 10px
+    margin: 0 0 15px 0
+    padding: 15px
+
+    // CARD--content
+    .dashboard__mobile__card--content
+      .card--info
+        display: flex
+
+        div
+          margin: 0 15px 0 0
+          span
+            display: block
+            font-family: 'Open Sans'
+            font-weight: 400
+            font-size: 12px
+            color: #9D9D9D
+
+            &:first-of-type
+              font-family: 'Open Sans'
+              font-weight: 600
+              font-size: 15px
+              color: #30404F
+              margin: 0 0 5px 0
+
+      .card--subscription
+        display: flex
+        justify-content: space-between
+
+        .subscription-type
+          span
+            display: block
+
+            &:first-of-type
+              font-family: 'Open Sans'
+              font-weight: 700
+              font-size: 20px
+              color: #30404F
+              
+            &:last-of-type
+              font-family: 'Open Sans'
+              font-weight: 400
+              font-size: 15px
+              color: #ADB3BE
+
+        .ammount
+          span
+            text-align: right
+            font-family: 'Open Sans'
+            font-weight: 700
+            font-size: 30px
+            color: #4BD1A0
+
+      .card--package
+        .package-info
+          display: flex
+          margin: 0 0 20px 0
+
+          .icon
+            margin: 0 15px 0 0
+
+          div
+            span
+              display: block
+
+              &:first-of-type
+                font-family: 'Poppins', sans-serif
+                font-weight: 500
+                font-size: 15px
+                color: #30404F
+
+              &:last-of-type
+                font-family: 'Open Sans', sans-serif
+                font-weight: 600
+                font-size: 12px
+                color: #626374
+
+        ul
+          list-style-type: none
+          margin: 0 0 0 10px
+          
+          li
+            margin: 0 0 15px 0
+            font-family: 'Open Sans', sans-serif
+            font-weight: 400
+            font-size: 12px
+            color: #969696
+
+            img
+              margin: 0 25px 0 0
+
+    // CARD--button
+    .dashboard__mobile__card--button
+      margin: 20px 0 0 0
+
+      a
+        width: 100%
+        display: block
+        background-color: #4BD1A0
+        border-radius: 5px
+        padding: 20px 0
+        font-family: 'Open Sans', sans-serif
+        font-weight: 600
+        font-size: 12px
+        text-transform: uppercase
+        color: white
+        text-decoration: none
+        text-align: center
+
+  .dashboard__mobile__switch
+    width: 100%
+    background-color: #EBEBEB
+    margin: 0 0 10px 0
+    padding: 2px
+    border-radius: 10px
+
+    a
+      display: inline-block
+      width: 50%
+      padding: 15px 0
+      text-align: center
+      color: #258C91
+      text-decoration: none
+      border-radius: 10px
+      font-family: 'Raleway', sans-serif
+      font-weight: 600
+      font-size: 12px
+      
+      &.selected
+        background-color: white
+
+.dashboard__mobile__footer__nav
+  margin: 200px 0 0 0
+  display: none
+
+  @media screen and (max-width: 425px)
+    display: block
+
+  nav
+    a
+      display: flex
+      justify-content: center
+      align-items: center
+      font-family: 'Raleway', sans-serif
+      font-weight: 700
+      font-size: 15px
+      color: white
+      text-decoration: none
+      padding: 20px 0
+
+      &:first-of-type
+        background-color: #49CAB3
+
+      &:last-of-type
+        background-color: #5CDCC5
+
+      img
+        margin: 0 10px 0 0
+
+// MODAL/POPUP
+.dashboard__modal
+  width: 1200px
+  margin: 0 auto
+  position: relative
+  display: flex
+  flex-direction: column
+  justify-content: center
+  align-items: center
+
+  .modal__close
+    position: absolute
+    top: 15px
+    right: 50px
+    
+    a
+      display: block
+      font-size: 3rem
+      text-decoration: none
+      color: inherit
+
+  .modal__navbar
+    width: 1200px
+    margin: 20px auto 50px auto
+
+    a
+      display: inline-block
+      width: 150px
+
+      img
+        width: 100%
+  
+  .modal__heading
+    text-align: center
+
+    h1
+      font-family: 'Raleway', sans-serif
+      font-weight: 700
+      font-size: 20px
+      color: #2B2C43
+      margin: 0 0 20px 0
+
+    span
+      font-family: 'Raleway', sans-serif
+      font-weight: 400
+      font-size: 15px
+      color: #626374
+
+  .modal__image
+    margin: 75px 0
+
+    img
+      width: 137px
+      height: 137px
+      vertical-align: bottom
+
+  .modal__text
+    margin: 0 0 20px 0
+    text-align: center
+
+    span
+      font-family: 'Open Sans', sans-serif
+      font-weight: 400
+      font-size: 12px
+      color: #626374
+      line-height: 22px
+
+  .modal__button
+    margin: 0 0 25px 0
+    a
+      width: 300px
+      display: inline-block
+      border-radius: 5px
+      background-color: #4BD1A0
+      padding: 15px
+      text-decoration: none
+      font-family: 'Open Sans', sans-serif
+      font-weight: 700
+      font-size: 15px
+      color: white
+      text-align: center
+
+  .modal__copyright
+    text-align: center
+    margin: 0 0 40px 0
+
+    span
+      font-family: 'Open Sans', sans-serif
+      font-weight: 600
+      font-size: 10px
+      color: #626374
+
+
+
+
+
+
+
+
+
+

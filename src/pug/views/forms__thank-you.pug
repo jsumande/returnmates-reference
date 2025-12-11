@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Forms - Payment Information
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600&family=Raleway:wght@400;500;700&display=swap" rel="stylesheet")
+    link(rel="stylesheet", href="../css/formset-payment.css")
+  
+  body
+    //- NAVBAR (Logo only)
+    .navbar
+      .navbar__logo
+        a(href="#"): img(src="../img/logo.png", alt="")
+
+    //- CONTENT AREA
+    .content
+      .content__container.flex
+        .thank-you
+          span Congratulations!
+          span You have successfully scheduled a pick-up.
+          span You'll receive an email confirmation as well as a text <br/>message reminder the day of your pick up
+          img(src="../img/open-box-colored.png", alt="")
+          span Loving Returnmates? Tell a friend and help them <br/>make online shopping even more convenient
+          .thankyou-buttons
+            a(href="#") Invite friends to try for Free
+            a(href="#")
+              .google-icon
+              | Add to Google Calendar
+    
+    //- FOOTER (Links only)
+    footer
+      .footer
+        span © Returnmates 
+        span | All rights reserved
+        //- nav
+        //-   a(href="#") Terms
+        //-   a(href="#") Policy

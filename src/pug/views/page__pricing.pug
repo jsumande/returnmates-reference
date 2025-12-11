@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Document
+    link(rel="stylesheet" href="./css/pages.css")
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;600&family=Raleway:wght@500;700&display=swap" rel="stylesheet")
+  
+  body
+    nav
+      .navbar.eyedrop-spacing
+        .navbar__content
+          a(href="#").hamburger-button
+            img(src="./img/bars.png", alt="")
+
+          .logo
+            a(href="#"): img(src="./img/logo.png", alt="")
+
+          .navigation.invisible
+            ul
+              li: a(href="#") Pricing
+              li: a(href="#") About
+
+            a(href="#", style="margin-left:15px").button.button-outline Log In
+            a(href="#", style="margin-left:15px").button.button-blue Free Trial
+
+    section
+      .section__subscription
+        .heading
+          h1 Never Worry About <br/>Returns Again
+          span Enjoy our 30 day free trial. Cancel anytime.
+
+        .switch__container
+          .switch
+            input(type="radio", id="monthly", name="subscription", value="1")
+            label(for="monthly")
+              span Annual
+              span $10/month  
+            input(type="radio", id="semi-annual", name="subscription", value="2" checked)
+            label(for="semi-annual")
+              span Semi-annual
+              span $8/mon
+            input(type="radio", id="yearly", name="subscription", value="3")
+            label(for="yearly")
+              span Yearly
+              span $6/mon
+
+        .subscription__banner
+          .checklist
+            ul
+              li
+                img(src="./img/checklist-icon.png", alt="")
+                | Unlimited pick-ups
+              li
+                img(src="./img/checklist-icon.png", alt="")
+                | Free Label Print
+              li
+                img(src="./img/checklist-icon.png", alt="")
+                | Free Cardboard Box
+              li
+                img(src="./img/checklist-icon.png", alt="")
+                | Email & Phone Support
+
+          .banner
+            .subscription-price
+              span $49.99
+              span / 6 mos
+            .subscription-type
+              span Semi-annual
+            a(href="./thank-you.html").select-plan Choose Plan
+
+    a(href="#").cta Schedule A Pick Up
+
+    section
+      .section__info
+        .content
+          div
+            span Lorem Ipsum
+            h2 No Hidden Charges
+            p Lorem ipsum dolor sit amet, consectetur <br/>adipiscing elit. Phasellus at gravida diam. <br/>Suspendisse dignissim nisl vitae semper
+            a(href="#") Get Started
+        .image
+          img(src="./img/no-hidden-charges-img.png", alt="")
+
+    footer
+      .footer
+        .footer__content
+          span Have questions?
+          span We have answers!
+          ul
+            li
+              img(src="./img/phone-icon.png", alt="")
+              | (805) 246-7174
+            li
+              img(src="./img/mail-icon.png", alt="")
+              | hello@returnmates.com
+            li
+              img(src="./img/map-pin-icon.png", alt="")
+              | 1113 Electric Avenue, Venice CA, 90291
+
+          .footer__nav
+            nav
+              a(href="#") home
+              a(href="#") pricing
+              a(href="#") about
+              a(href="#") terms
+              a(href="#") policy
+
+        .footer__copy
+          span Copyright 2020. <span>All rights reserved.</span>
+          .social-icons
+            a(href="#"): img(src="./img/facebook-icon.png", alt="")
+            a(href="#"): img(src="./img/instagram-icon.png", alt="")
+            a(href="#"): img(src="./img/linkedin-icon.png", alt="")
+
+
+
+
+
+
+
+
+
+
+
+

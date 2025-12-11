@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Forms - Payment Information
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600&family=Raleway:wght@500;700&display=swap" rel="stylesheet")
+    link(rel="stylesheet", href="../css/formset-payment.css")
+  
+  body
+    //- NAVBAR (Logo only)
+    .navbar
+      .navbar__logo
+        a(href="#"): img(src="../img/logo.png", alt="")
+
+    //- CONTENT AREA
+    .content
+      .content__container
+        .content__column
+          .heading
+            h1 Payment Information
+
+          .payment__form
+            form(action="")
+              .field
+                span Payment Method
+                input(type="text", placeholder="Card Number").w-50-real
+                input(type="text", placeholder="MM / YY").w-25
+                input(type="text", placeholder="CVC").w-25
+                input(type="text", placeholder="Name of Card").w-100
+
+              .field
+                span Billing Address
+                input(type="text", placeholder="Street Address").w-50
+                input(type="text", placeholder="Apt./Suite (Optional)").w-50
+                input(type="text", placeholder="City").w-50
+                input(type="text", placeholder="Zip code").w-50
+
+              .field--checkbox
+                input(type="checkbox", id="is-pickup-address", name="same-pickup-address", value="1")
+                label(for="is-pickup-address") Same as pick-up address
+
+              //- button
+              input(type="submit", value="Save Changes")
+
+          .buttons
+            a(href="#") Next
+            a(href="#") Back
+
+        .content__column
+          .promo-code
+            img(src="../img/open-box-colored.png", alt="")
+            span Promo Code:
+            span Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            .input-group
+              form(action="")
+                input(type="text", placeholder="Enter promo code")
+                input(type="submit", value="Apply")
+    
+    //- FOOTER (Links only)
+    footer
+      .footer
+        span © Returnmates 
+        nav
+          a(href="#") Terms
+          a(href="#") Policy

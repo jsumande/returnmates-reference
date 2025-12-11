@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Dashboard - Account</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Poppins:wght@600&amp;family=Raleway:wght@500;700&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="../css/dashboard.css"/>
+  </head>
+  <body>
+    <div class="dashboard">
+      <div class="dashboard__container">
+        <div class="dashboard__sidebar">
+          <div class="dashboard__logo"><img src="../img/logo-white.png" alt=""/></div>
+          <div class="dashboard__nav">
+            <nav><a href="../dashboard/account.html"><img src="../img/dashboard-icon-account.png" alt=""/>Account</a><a class="active" href="../dashboard/payment.html"><img src="../img/dashboard-icon-payment.png" alt=""/>Payment</a><a href="../dashboard/return-history.html"><img src="../img/dashboard-icon-history.png" alt=""/>Return History</a><a href="../dashboard/rewards-program.html"><img src="../img/dashboard-icon-rewards.png" alt=""/>Rewards Program</a><a class="active" href="#"><img src="../img/dashboard-icon-schedule.png" alt=""/>Schedule a pick up</a></nav>
+          </div>
+        </div>
+        <div class="dashboard__content">
+          <div class="container">
+            <div class="heading">
+              <h1>Change subscription</h1>
+            </div>
+            <form action="">
+              <div class="form uneven--grid">
+                <div class="form__column">
+                  <div class="switch">
+                    <input type="radio" id="monthly" name="subscription" value="1"/>
+                    <label for="monthly"><span>Annual</span><span>$10/month</span></label>
+                    <input type="radio" id="semi-annual" name="subscription" value="2" checked="checked"/>
+                    <label for="semi-annual"><span>Semi-annual</span><span>$8/mon</span></label>
+                    <input type="radio" id="yearly" name="subscription" value="3"/>
+                    <label for="yearly"><span>Yearly</span><span>$6/mon</span></label>
+                  </div>
+                  <div class="subscription__banner">
+                    <div class="checklist">
+                      <ul>
+                        <li><img src="../img/checklist-icon.png" alt=""/>Unlimited pick-ups</li>
+                        <li><img src="../img/checklist-icon.png" alt=""/>Free Label Print</li>
+                        <li><img src="../img/checklist-icon.png" alt=""/>Free Cardboard Box</li>
+                        <li><img src="../img/checklist-icon.png" alt=""/>Email & Phone Support</li>
+                      </ul>
+                    </div>
+                    <div class="banner">
+                      <div class="subscription-price"><span>$49.99</span><span>/ 6 mos</span></div>
+                      <div class="subscription-type"><span>Semi-annual</span></div><a class="select-plan" href="#">Choose Plan</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="form__column">
+                  <div class="frequent-question"><span>When will I be billed?</span><span>Your {{Account}} will be billed at the end of your trial period (if applicable) on confirmation of your subscription.</span></div>
+                  <div class="frequent-question"><span>Does My Subscription Auto Renew?</span><span>Yes. You can disable this at any time, or pay using your available credit.</span></div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="dashboard__footer"><span>Copyright 2020. <b>All rights reserved</b></span>
+        <nav><a href="#">Home</a><a href="#">Pricing</a><a href="#">About</a><a href="#">Terms</a><a href="#">Policy</a><a href="#">FAQs</a></nav>
+      </div>
+    </div>
+  </body>
+</html>

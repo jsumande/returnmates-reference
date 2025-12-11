@@ -1,0 +1,88 @@
+.highlight
+	position: relative
+	top: -100px
+	width: 95%
+	margin: 0 auto
+	padding: 64px 0
+	background-color: white
+	box-shadow: 0 4px 9px rgba(0,0,0, 11%)
+	z-index: 998
+
+	@media screen and (max-width: 768px)
+		padding: 30px 0
+		top: -50px
+
+	@media screen and (max-width: 425px)
+		width: 100%
+		top: 0
+		box-shadow: none
+		background-color: #49CAB3
+
+	.highlight__container
+		width: 1090px
+		margin: 0 auto
+		display: flex
+		flex-direction: row
+		align-items: center
+
+		@media screen and (max-width: 1024px)
+			width: 100%
+			padding: 0 50px
+      
+		@media screen and (max-width: 425px)
+			width: 100%
+			padding: 0 30px
+      
+		img
+			width: 78px
+			height: 78px
+
+			@media screen and (max-width: 425px)
+				filter: brightness(150%)
+				width: 67px
+				height: 67px
+        
+		div
+			width: 1240px
+			margin: 0 50px
+
+			@media screen and (max-width: 1024px)
+				width: 100%
+
+			@media screen and (max-width: 425px)
+				margin: 0 0 0 20px
+        
+			h3
+				font-family: 'Raleway', sans-serif
+				font-weight: 700
+				font-size: 30px
+				color: #4BD1A0
+
+				@media screen and (max-width: 425px)
+					font-size: 18px
+					margin-bottom: 10px
+					color: white
+          
+			p
+				font-family: 'Raleway', sans-serif
+				font-weight: 700
+				// text-align: center
+				font-size: 20px
+				color: #258C91
+				line-height: 130%
+
+				@media screen and (max-width: 425px)
+					font-size: 15px
+          
+		& > p
+			font-family: 'Open Sans', sans-serif
+			font-weight: 600
+			font-size: 12px
+			color: #7E7A99
+			line-height: 180%
+
+			@media screen and (max-width: 425px)
+				display: none
+        
+			br
+				display: none

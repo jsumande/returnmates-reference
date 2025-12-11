@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Dashboard - Rewards Program
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600&family=Raleway:wght@500;700&display=swap" rel="stylesheet")
+    link(rel="stylesheet", href="../css/dashboard.css")
+
+  body
+    .dashboard
+      .dashboard__container
+        .dashboard__sidebar
+          //- LOGO
+          .dashboard__logo: img(src="../img/logo-white.png", alt="")
+          //- NAVIGATION
+          .dashboard__nav
+            nav
+              a(href="../dashboard/account.html")
+                img(src="../img/dashboard-icon-account.png", alt="")
+                | Account
+              a(href="../dashboard/payment.html")
+                img(src="../img/dashboard-icon-payment.png", alt="")
+                | Payment
+              a(href="../dashboard/return-history.html")
+                img(src="../img/dashboard-icon-history.png", alt="")
+                | Return History
+              a(href="../dashboard/rewards-program.html").active
+                img(src="../img/dashboard-icon-rewards.png", alt="")
+                | Rewards Program
+              //- this is always active
+              a(href="#").active
+                img(src="../img/dashboard-icon-schedule.png", alt="")
+                | Schedule a pick up
+
+        .dashboard__content
+          .container__column
+            .rewards
+              .rewards__heading
+                img(src="../img/open-box.png", alt="")
+                span Give 10 get 10
+                span Get an extra credit for every referral that signs up <br/>with returnmates.
+              .input__group
+                input(type="text", placeholder="Enter the email addresses")
+                input(type="submit", value="Send invites")
+              .separator
+                span or
+              .input__group--other
+                span Share your link
+                input(type="text", placeholder="https://www.sample.com/r")
+                input(type="submit", value="Copy link").gray
+            
+          //- .container__column
+
+      .dashboard__footer
+        span Copyright 2020. <b>All rights reserved</b>
+        nav
+          a(href="#") Home
+          a(href="#") Pricing
+          a(href="#") About
+          a(href="#") Terms
+          a(href="#") Policy
+          a(href="#") FAQs

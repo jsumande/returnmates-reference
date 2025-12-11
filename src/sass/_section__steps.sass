@@ -1,0 +1,145 @@
+.steps
+  width: 100%
+  padding: 140px 0 180px 0
+  position: relative
+  background-image: url('../img/snazzy-image.png')
+  background: linear-gradient(rgba(255, 255, 255, .7), rgba(255, 255, 255, .7)), url('../img/snazzy-image.png')
+  background-repeat: no-repeat
+  background-size: 110%
+  background-position: center center
+
+  @media screen and (max-width: 768px)
+    padding-top: 100px
+    padding-bottom: 100px
+    
+  @media screen and (max-width: 425px)
+    padding: 80px 0 70px 0
+    background-size: cover
+    background-position: center 75%
+    
+  .steps__container
+    width: 990px
+    margin: 0 auto
+    text-align: center
+		
+    @media screen and (max-width: 1024px)
+      width: 100%
+      padding-left: 50px
+      padding-right: 50px
+      
+    @media screen and (max-width: 768px)
+      padding-left: 20px
+      padding-right: 20px
+      
+    .heading
+      width: 512px
+      margin: 0 auto 56px auto
+
+      @media screen and (max-width: 425px)
+        width: 100%
+        
+      h2
+        font-family: 'Poppins', sans-serif
+        font-size: 30px
+        font-weight: 600
+        line-height: 40px
+        color: #258C91
+        text-transform: capitalize
+
+        @media screen and (max-width: 425px)
+          font-size: 25px
+        
+      span
+        font-family: 'Poppins', sans-serif
+        font-size: 25px
+        font-weight: 400
+        color: #258C91
+
+        @media screen and (max-width: 425px)
+          font-size: 18px
+        
+    .cards
+      display: flex
+      flex-direction: row
+      justify-content: space-between
+
+      @media screen and (max-width: 425px)
+        flex-direction: column
+        
+      .card
+        width: 275px
+        background-color: white
+        box-shadow: 0 4px 15px rgba(0,0,0, 10%)
+        border-radius: 15px
+        padding: 45px 35px 60px 35px
+			
+        @media screen and (max-width: 768px)
+          width: 225px
+          
+        @media screen and (max-width: 425px)
+          width: 100%
+          margin-bottom: 20px
+          display: flex
+          flex-direction: row-reverse
+          align-items: center
+          padding: 15px 20px
+          
+        .card__icon
+          width: 105px
+          height: 105px
+          border-radius: 50%
+          background-color: rgba(75,209,160, 15%)
+          margin: 0 auto 35px auto
+          display: flex
+          justify-content: center
+          align-items: center
+
+          @media screen and (max-width: 425px)
+            width: 50px
+            height: 50px
+            margin: 0 0 0 30px
+            
+          img
+            @media screen and (max-width: 425px)
+              transform: scale(.5)
+              transform-origin: center center
+        
+        .card__info
+          & > span
+            display: block
+            
+          span.card__step-no
+            font-family: 'Open Sans', sans-serif
+            font-weight: 600
+            font-size: 12px
+            text-transform: uppercase
+            color: #4BD1A0
+            margin: 0 0 20px 0
+
+            @media screen and (max-width: 425px)
+              text-align: left
+              margin: 0 0 5px 0
+              font-size: 10px
+              
+          span.card__title
+            font-family: 'Raleway', sans-serif
+            font-weight: bold
+            font-size: 15px
+            color: #258C91
+            margin: 0 0 25px 0
+
+            @media screen and (max-width: 425px)
+              text-align: left
+              margin: 0 0 10px 0
+              
+          span.card__description
+            font-family: 'Open Sans', sans-serif
+            font-weight: 400
+            font-size: 12px
+            color: #626374
+
+
+            @media screen and (max-width: 425px)
+              text-align: left
+              font-size: 14px
+              

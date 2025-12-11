@@ -1,0 +1,80 @@
+section
+	.testimonial
+		.slide-content
+			width: 80%
+			margin: 0 auto
+			display: grid
+			grid-template-columns: auto auto
+
+			.testimonial__image
+				width: 237px
+				height: 237px
+				background-color: #C4C4C4
+				border-radius: 50%
+				margin: 0 70px 0 0
+				overflow: hidden
+
+				@media screen and (max-width: 1024px)
+					width: 150px
+					height: 150px
+
+				@media screen and (max-width: 425px)
+					width: 60px
+					height: 60px
+					margin: 0 20px 0 0
+
+				img
+					width: 100%
+
+			.testimonial__info
+				display: flex
+				flex-direction: column
+				text-align: left
+
+				.testimonial__name-and-rating
+					display: flex
+					align-items: center
+					margin: 0 0 45px 0
+
+					@media screen and (max-width: 768px)
+						flex-direction: column
+						align-items: normal
+
+					@media screen and (max-width: 425px)
+						flex-direction: row
+						align-items: center
+						margin: 0 0 15px 0
+
+					span
+						display: inline
+						margin: 0 30px 0 0
+						font-family: 'Raleway', sans-serif
+						font-weight: 700
+						font-size: 40px
+
+						@media screen and (max-width: 768px)
+							margin: 0 0 15px 0
+							display: block
+							font-size: 30px
+
+						@media screen and (max-width: 425px)
+							font-size: 18px
+							margin: 0 15px 0 0
+
+					.rating
+						img
+							@media screen and (max-width: 425px)
+								width: 10px
+								height: 10px
+
+				.testimonial__text
+					p
+						display: inline-block
+						font-family: 'Raleway', sans-serif
+						font-weight: 500
+						font-size: 20px
+						line-height: 26px
+
+						@media screen and (max-width: 425px)
+							font-size: 12px
+							line-height: 15px

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Dashboard - Account
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600&family=Raleway:wght@500;700&display=swap" rel="stylesheet")
+    link(rel="stylesheet", href="../css/dashboard.css")
+
+  body
+    //- DASHBAORD DESKTOP VIEW
+    .dashboard
+      .dashboard__container
+        .dashboard__sidebar
+          //- LOGO
+          .dashboard__logo: img(src="../img/logo-white.png", alt="")
+          //- NAVIGATION
+          .dashboard__nav
+            nav
+              a(href="../dashboard/account.html").active
+                img(src="../img/dashboard-icon-account.png", alt="")
+                | Account
+              a(href="../dashboard/payment.html")
+                img(src="../img/dashboard-icon-payment.png", alt="")
+                | Payment
+              a(href="../dashboard/return-history.html")
+                img(src="../img/dashboard-icon-history.png", alt="")
+                | Return History
+              a(href="../dashboard/rewards-program.html")
+                img(src="../img/dashboard-icon-rewards.png", alt="")
+                | Rewards Program
+              //- this is always active
+              a(href="#").active
+                img(src="../img/dashboard-icon-schedule.png", alt="")
+                | Schedule a pick up
+
+        .dashboard__content
+          .container
+            .heading: h1 Accounts Details
+            form(action="")
+              .form
+                .form__column
+                  .field
+                    label Name
+                    input(type="text", placeholder="First Name")
+                    input(type="text", placeholder="Surname")
+                  .field.field--medium
+                    label Phone
+                    input(type="text", placeholder="(XXX) XXX-XXXX")
+                  .field.field--medium
+                    label Email
+                    input(type="email", placeholder="janedoe@email.com")
+                .form__column
+                  .field
+                    label Address
+                    input(type="text", placeholder="Street Address")
+                    input(type="text", placeholder="Apt/Suite No. (Optional)")
+                    .field-group
+                      input(type="text", placeholder="City")
+                      input(type="text", placeholder="Zip code")
+                  .field.field--block
+                    label Special instructions
+                    input(style="width:340px;", type="text", placeholder="i.e. building access codes, location of door, etc.")
+                    a(href="#"): em Change Password
+                  .field
+                    input(type="submit", value="Save Changes")
+
+      .dashboard__footer
+        span Copyright 2020. <b>All rights reserved</b>
+        nav
+          a(href="#") Home
+          a(href="#") Pricing
+          a(href="#") About
+          a(href="#") Terms
+          a(href="#") Policy
+          a(href="#") FAQs
+
+    //- DASHBAORD MOBILE VIEW
+    .dashboard__mobile
+      //- NAVBAR
+      .dashboard__mobile__navbar
+        .dashboard__mobile__navbar--hamburger
+          a(href="#"): img(src="../img/hamburger-icon.png", alt="")
+
+        .dashboard__mobile__navbar--logo
+          a(href="#"): img(src="../img/logo.png", alt="")
+
+      //- HEADING
+      .dashboard__mobile__heading
+        h1 Account Settings
+
+      //- CARD--INFO
+      .dashboard__mobile__card
+        .dashboard__mobile__card--content
+          .card--info
+            div
+              img(src="../img/blurb.png", alt="")
+            div
+              span Jane Doe
+              span 123 address goes here
+              span Lorem ipsum dolor
+              span +1 235356579743
+
+          .dashboard__mobile__card--button
+            a(href="#") Edit Information
+
+      //- SWITCH TAB
+      .dashboard__mobile__switch
+        a(href="#").selected Subscription
+        a(href="#") Wallet
+
+      //- CARD--SUBSCRIPTION/WALLET
+      .dashboard__mobile__card
+        //- CARD--content
+        .dashboard__mobile__card--content            
+          //- package
+          .card--subscription
+            .subscription-type
+              span Semi-annual
+              span $8 per month
+            .ammount
+              span $49.99
+
+        //- CARD--button
+        .dashboard__mobile__card--button
+          a(href="#") Change or cancel subscription
+
+      //- CARD--PACKAGE
+      .dashboard__mobile__card
+        .dashboard__mobile__card--content
+          .card--package
+            .package-info
+              .icon: img(src="../img/checklist-icon-large.png", alt="")
+              div
+                span Package 1
+                span Pick up scheduled
+            ul
+              li 
+                img(src="../img/dot-indicator-filled.png", alt="") 
+                | Pick-up: 10-7-2020 10pm
+              li 
+                img(src="../img/dot-indicator-unfilled.png", alt="") 
+                | Returned
+    
+    .dashboard__mobile__footer__nav
+      nav
+        a(href="./return-history.html") 
+          img(src="../img/dashboard-icon-history.png", alt="") 
+          | Returns History
+        a(href="./rewards-program.html") 
+          img(src="../img/dashboard-icon-rewards.png", alt="") 
+          | Rewards Program

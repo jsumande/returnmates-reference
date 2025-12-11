@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Returnamets - Forms
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600&family=Raleway:wght@500;700&display=swap" rel="stylesheet")
+    link(rel="stylesheet", href="../css/formset.css")
+
+  body.form-set
+  
+    .formset__container
+      //- logo
+      //- steps indicator
+      //- copyright & terms, policy nav
+      .sidebar
+        .logo
+          a(href="#"): img(src="../img/logo.png", alt="")
+
+        .form__steps
+          .dotted-line
+          .form__step
+            .indicator
+              .indicator__icon--checked
+            .form__step--description
+              span Personal Information
+              span We'll save this info so you <br/>can skip it next time
+
+          .form__step
+            .indicator
+              .indicator__icon--checked
+            .form__step--description
+              span Schedule Your Pickup
+              span Choose a pick up day that <br/>works for you
+
+          .form__step
+            .indicator
+              .indicator__icon--checked
+            .form__step--description
+              span Package Information
+              span Tell us a little about your package(s) to <br/>ensure it gets to the correct destination
+              
+              .no-of-packages
+                .small-indicator-icon--checked
+                span Package 1
+
+              //- .no-of-packages
+              //-   .small-indicator-icon--unchecked
+              //-   span Package 2
+
+              //- .no-of-packages
+              //-   .small-indicator-icon--unchecked
+              //-   span Package 3
+
+              //- .no-of-packages
+              //-   .small-indicator-icon--unchecked
+              //-   span Package 4
+
+              //- .no-of-packages
+              //-   .small-indicator-icon--unchecked
+              //-   span Package 5
+
+          .form__step
+            .indicator
+              .indicator__icon--checked
+            .form__step--description
+              span Pickup Method
+              span Choose between a contactless <br/>option or a direct handoff
+
+      .contents
+        .logo--mobile
+          a(href="#"): img(src="../img/logo.png", alt="")
+          
+        .progress-circle
+          img(src="../img/progress-circle-6-of-6.png", alt="")
+
+        .pickup-method-heading
+          h1 Select your prefered pick-up method:
+          //- span Reminder: We print your label, provide a box (if necessary) and package your item
+
+        .heading--mobile
+          h1 Pick-up method
+
+        form(action="")
+          .pickup-method-container
+            .select-pickup-method
+              .pickup-method
+                input(type="radio", name="pickup-method", id="doorstep", value="1")
+                label(for="doorstep")
+                  .icon: img(src="../img/leave-on-doorstep.png", alt="")
+                  .description
+                    span Leave on doorstep
+                    span You receive a heads up on when to leave your package outside
+              .pickup-method
+                input(type="radio", name="pickup-method", id="handoff", value="2")
+                label(for="handoff")
+                  .icon: img(src="../img/direct-handoff.png", alt="")
+                  .description
+                    span Direct handoff to Returnmates
+                    span Don't feel comfortable leaving your package outside? Select direct handoff
+
+          //- use this when you're going to use the form
+          //- input(type="submit", value="Back")
+          //- input(type="submit", value="Next")
+
+          //- temporary buttons
+          .formset-buttons
+            a(href="./schedule-your-pickup.html").back Back
+            a(href="./choose-subscription.html").next Next

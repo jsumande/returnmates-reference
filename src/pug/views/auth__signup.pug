@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Returnmates - Sign Up
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600&family=Raleway:wght@400;500;700&display=swap" rel="stylesheet")
+    link(rel="stylesheet", href="../css/auth.css")
+
+  body
+    .auth
+      a(href="#").auth__close-button &times;
+      .auth__container
+        .auth__card
+          .auth__logo
+            img(src="../img/logo.png", alt="")
+
+          .auth__heading
+            h1 We’re in Santa Monica!
+            span Create your free account today
+
+          a(href="#").button--google
+            div
+              img(src="../img/g-icon.png", alt="")
+              | Sign up with Google
+
+          .auth__separator
+            span or
+            .line
+
+          .auth__input
+            input(type="email", placeholder="Enter Email")
+            input(type="password", placeholder="Enter Password")
+
+          .auth__disclaimer
+            span By signing up, you agree to our <br/><a href="#">Terms of Service</a> & <a href="#">Privacy Policy</a>
+          
+          a(href="#").button Create Account
+
+          .auth__login-link
+            span Already have an account? <a href="#">Log-in</a> here.

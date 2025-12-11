@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Forms - Payment Information</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Poppins:wght@600&amp;family=Raleway:wght@500;700&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="../css/formset-payment.css"/>
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="navbar__logo"><a href="#"><img src="../img/logo.png" alt=""/></a></div>
+    </div>
+    <div class="content">
+      <div class="content__container">
+        <div class="content__column">
+          <div class="heading">
+            <h1>Payment Information</h1>
+          </div>
+          <div class="payment__form">
+            <form action="">
+              <div class="field"><span>Payment Method</span>
+                <input class="w-50-real" type="text" placeholder="Card Number"/>
+                <input class="w-25" type="text" placeholder="MM / YY"/>
+                <input class="w-25" type="text" placeholder="CVC"/>
+                <input class="w-100" type="text" placeholder="Name of Card"/>
+              </div>
+              <div class="field"><span>Billing Address</span>
+                <input class="w-50" type="text" placeholder="Street Address"/>
+                <input class="w-50" type="text" placeholder="Apt./Suite (Optional)"/>
+                <input class="w-50" type="text" placeholder="City"/>
+                <input class="w-50" type="text" placeholder="Zip code"/>
+              </div>
+              <div class="field--checkbox">
+                <input type="checkbox" id="is-pickup-address" name="same-pickup-address" value="1"/>
+                <label for="is-pickup-address">Same as pick-up address</label>
+              </div>
+              <input type="submit" value="Save Changes"/>
+            </form>
+          </div>
+          <div class="buttons"><a href="#">Next</a><a href="#">Back</a></div>
+        </div>
+        <div class="content__column">
+          <div class="promo-code"><img src="../img/open-box-colored.png" alt=""/><span>Promo Code:</span><span>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span>
+            <div class="input-group">
+              <form action="">
+                <input type="text" placeholder="Enter promo code"/>
+                <input type="submit" value="Apply"/>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="footer"><span>© Returnmates </span>
+        <nav><a href="#">Terms</a><a href="#">Policy</a></nav>
+      </div>
+    </footer>
+  </body>
+</html>

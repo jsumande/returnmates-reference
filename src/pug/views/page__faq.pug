@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Document
+    link(rel="stylesheet" href="./css/pages.css")
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;600&family=Raleway:wght@500;700&display=swap" rel="stylesheet")
+  
+  body
+    nav
+      .navbar.eyedrop-spacing
+        .navbar__content
+          a(href="#").hamburger-button
+            img(src="./img/bars.png", alt="")
+
+          .logo
+            a(href="#"): img(src="./img/logo.png", alt="")
+
+          .navigation
+            ul
+              li: a(href="#").bg-light Pricing
+              li: a(href="#").bg-light About
+
+            a(href="#", style="margin-left:15px").button.button-outline--blue Log In
+            a(href="#", style="margin-left:15px").button.button-blue Free Trial
+
+    section
+      .section.section--columned
+        .section__content
+          .heading
+            h1 Frequently Asked Questions
+
+          p Lorem ipsum dolor sit amet consectetur adipisicing elit.
+
+          span Lorem, ipsum dolor.
+
+          img(src="./img/mobile-map.png", alt="")
+
+        .section__content 
+          h2 Lorem ipsum dolor sit amet.
+          p Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consequatur perferendis iusto ea, velit tempore, corrupti doloremque officia aspernatur consequuntur nihil quis hic modi totam sint recusandae, vero suscipit fuga adipisci.
+          
+          .accordion
+            .option
+              input(type="checkbox", id="toggle1").toggle
+              label(for="toggle1").title 
+                span What if I already have a physical return label?
+                img(src="./img/caret-down.png", alt="")
+              .content
+                p Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            
+            .option
+              input(type="checkbox", id="toggle2").toggle
+              label(for="toggle2").title 
+                span Does your service process my refund?
+                img(src="./img/caret-down.png", alt="")
+              .content
+                p Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+            .option
+              input(type="checkbox", id="toggle3").toggle
+              label(for="toggle3").title 
+                span How do I know when my package gets returned to the online retailer?
+                img(src="./img/caret-down.png", alt="")
+              .content
+                p Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+            .option
+              input(type="checkbox", id="toggle4").toggle
+              label(for="toggle4").title 
+                span How long will my package be outside?
+                img(src="./img/caret-down.png", alt="")
+              .content
+                p Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.    
+
+            .option
+              input(type="checkbox", id="toggle5").toggle
+              label(for="toggle5").title 
+                span How do I know that my package got picked up safely?
+                img(src="./img/caret-down.png", alt="")
+              .content
+                p Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+            .option
+              input(type="checkbox", id="toggle6").toggle
+              label(for="toggle6").title 
+                span What if I’m not comfortable leaving my package outside?
+                img(src="./img/caret-down.png", alt="")
+              .content
+                p Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+            .option
+              input(type="checkbox", id="toggle7").toggle
+              label(for="toggle7").title 
+                span Is there a limit on the number of boxes I can return?
+                img(src="./img/caret-down.png", alt="")
+              .content
+                p Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+    footer
+      .footer
+        .footer__content
+          span Have questions?
+          span We have answers!
+          ul
+            li
+              img(src="./img/phone-icon.png", alt="")
+              | (805) 246-7174
+            li
+              img(src="./img/mail-icon.png", alt="")
+              | hello@returnmates.com
+            li
+              img(src="./img/map-pin-icon.png", alt="")
+              | 1113 Electric Avenue, Venice CA, 90291
+
+          .footer__nav
+            nav
+              a(href="#") home
+              a(href="#") pricing
+              a(href="#") about
+              a(href="#") terms
+              a(href="#") policy
+
+        .footer__copy
+          span Copyright 2020. <span>All rights reserved.</span>
+          .social-icons
+            a(href="#"): img(src="./img/facebook-icon.png", alt="")
+            a(href="#"): img(src="./img/instagram-icon.png", alt="")
+            a(href="#"): img(src="./img/linkedin-icon.png", alt="")

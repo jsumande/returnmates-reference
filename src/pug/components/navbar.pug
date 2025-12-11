@@ -1,0 +1,66 @@
+nav
+  .navbar.eyedrop-spacing
+    .navbar__content
+      a(href="#").hamburger-button: img(src="./img/bars.png", alt="")
+        
+      .logo
+        a(href="#"): img(src="./img/logo.png", alt="")
+
+      .navigation
+        ul
+          li: a(href="#") Pricing
+          li: a(href="#") About
+          
+        a(href="#").button.button-outline Log In
+        a(href="#").button.button-blue Free Trial
+
+        .is-hidden
+          a(href="#").button.button-blue Schedule a pickup
+          .dropdown
+            a(href="#").button.button-outline.button-has-icon
+              | Account 
+              img(src="./img/caret-down-solid.svg", alt="")
+            .dropdown__content
+              img(src="./img/caret-up-solid.svg", alt="")
+              .dropdown__content__row
+                img(src="./img/user-blurb-placeholder.png", alt="")
+                .user__info
+                  span.user-fullname Jane Doe
+                  span.user-email janedoe@email.com
+              .dropdown__content__row
+                span Available Credits: <b>6</b>
+                a(href="#") Edit profile
+                a(href="#") Return History        
+              .dropdown__content__row
+                a(href="#") Sign Out
+
+        //- IF (USER == LOGGED IN)
+          <div class="is-logged-in">
+            <a href="#" class="button button-blue">Schedule a pickup</a>
+            DROPDOWN
+            <div class="dropdown">
+              <a href="#" class="button button-outline button-has-icon">
+                Account
+                <img src="./img/caret-down-solid.svg" alt="" />
+              </a>
+              <div class="dropdown__content">
+                <img src="./img/caret-up-solid.svg" alt="" />
+                <div class="dropdown__content__row">
+                  <img src="./img/user-blurb-placeholder.png" alt="" />
+                  <div class="user__info">
+                    <span class="user-fullname">Jane Doe</span>
+                    <span class="user-email">janedoe@email.com</span>
+                  </div>
+                </div>
+                <div class="dropdown__content__row">
+                  <span>Available Credits: <b>6</b></span>
+                  <a href="#">Edit Profile</a>
+                  <a href="#">Return History</a>
+                </div>
+                <div class="dropdown__content__row">
+                  <a href="#">Sign Out</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        

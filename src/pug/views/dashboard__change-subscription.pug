@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Dashboard - Account
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600&family=Raleway:wght@500;700&display=swap" rel="stylesheet")
+    link(rel="stylesheet", href="../css/dashboard.css")
+
+  body
+    .dashboard
+      .dashboard__container
+        .dashboard__sidebar
+          //- LOGO
+          .dashboard__logo: img(src="../img/logo-white.png", alt="")
+          //- NAVIGATION
+          .dashboard__nav
+            nav
+              a(href="../dashboard/account.html")
+                img(src="../img/dashboard-icon-account.png", alt="")
+                | Account
+              a(href="../dashboard/payment.html").active
+                img(src="../img/dashboard-icon-payment.png", alt="")
+                | Payment
+              a(href="../dashboard/return-history.html")
+                img(src="../img/dashboard-icon-history.png", alt="")
+                | Return History
+              a(href="../dashboard/rewards-program.html")
+                img(src="../img/dashboard-icon-rewards.png", alt="")
+                | Rewards Program
+              //- this is always active
+              a(href="#").active
+                img(src="../img/dashboard-icon-schedule.png", alt="")
+                | Schedule a pick up
+
+        .dashboard__content
+          .container
+            .heading: h1 Change subscription
+            form(action="")
+              .form.uneven--grid
+                .form__column
+                  .switch
+                    input(type="radio", id="monthly", name="subscription", value="1")
+                    label(for="monthly")
+                      span Annual
+                      span $10/month
+                    input(type="radio", id="semi-annual", name="subscription", value="2" checked)
+                    label(for="semi-annual")
+                      span Semi-annual
+                      span $8/mon
+                    input(type="radio", id="yearly", name="subscription", value="3")
+                    label(for="yearly")
+                      span Yearly
+                      span $6/mon
+
+                  .subscription__banner
+                    .checklist
+                      ul
+                        li
+                          img(src="../img/checklist-icon.png", alt="")
+                          | Unlimited pick-ups
+                        li
+                          img(src="../img/checklist-icon.png", alt="")
+                          | Free Label Print
+                        li
+                          img(src="../img/checklist-icon.png", alt="")
+                          | Free Cardboard Box
+                        li
+                          img(src="../img/checklist-icon.png", alt="")
+                          | Email & Phone Support
+                    .banner
+                      .subscription-price
+                        span $49.99
+                        span / 6 mos
+                      .subscription-type
+                        span Semi-annual
+                      a(href="#").select-plan Choose Plan
+
+                .form__column
+                  .frequent-question
+                    span When will I be billed?
+                    span Your {{Account}} will be billed at the end of your trial period (if applicable) on confirmation of your subscription.
+                  .frequent-question
+                    span Does My Subscription Auto Renew?
+                    span Yes. You can disable this at any time, or pay using your available credit.
+
+      .dashboard__footer
+        span Copyright 2020. <b>All rights reserved</b>
+        nav
+          a(href="#") Home
+          a(href="#") Pricing
+          a(href="#") About
+          a(href="#") Terms
+          a(href="#") Policy
+          a(href="#") FAQs

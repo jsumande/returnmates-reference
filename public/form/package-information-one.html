@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Returnmates - Forms</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Poppins:wght@600&amp;family=Raleway:wght@500;700&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="../css/formset.css"/>
+  </head>
+  <body class="form-set">
+    <div class="formset__container">
+      <div class="sidebar">
+        <div class="logo"><a href="#"><img src="../img/logo.png" alt=""/></a></div>
+        <div class="form__steps">
+          <div class="dotted-line"></div>
+          <div class="form__step">
+            <div class="indicator">
+              <div class="indicator__icon--checked"></div>
+            </div>
+            <div class="form__step--description"><span>Personal Information</span><span>We'll save this info so you <br/>can skip it next time</span></div>
+          </div>
+          <div class="form__step">
+            <div class="indicator">
+              <div class="indicator__icon--checked"></div>
+            </div>
+            <div class="form__step--description"><span>Schedule Your Pickup</span><span>Choose a pick up day that <br/>works for you</span></div>
+          </div>
+          <div class="form__step">
+            <div class="indicator">
+              <div class="indicator__icon--checked"></div>
+            </div>
+            <div class="form__step--description"><span>Package Information</span><span>Tell us a little about your package(s) to <br/>ensure it gets to the correct destination</span>
+              <div class="no-of-packages">
+                <div class="small-indicator-icon--checked"></div><span>Package 1</span>
+              </div>
+            </div>
+          </div>
+          <div class="form__step">
+            <div class="indicator">
+              <div class="indicator__icon--unchecked"></div>
+            </div>
+            <div class="form__step--description"><span>Pickup Method</span><span>Choose between a contactless <br/>option or a direct handoff</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="contents">
+        <div class="logo--mobile"><a href="#"><img src="../img/logo.png" alt=""/></a></div>
+        <div class="progress-circle"><img src="../img/progress-circle-5-of-6.png" alt=""/></div>
+        <div class="heading">
+          <h1>Package 1</h1>
+        </div>
+        <div class="heading--mobile">
+          <h1>Package 1</h1><span>Please select the type of your return label</span>
+        </div>
+        <form action="">
+          <div class="return-label"><span>Please select the type of your return label</span>
+            <div class="return-label-selection">
+              <input id="physical-label" type="radio" name="return_label" value="1"/>
+              <label for="physical-label">
+                <div class="label-image"><img src="../img/physical-label.png" alt=""/></div>
+                <div class="label-info"><span>Physical Label</span><span>Your box came with a physical return label</span></div>
+              </label>
+              <input id="digital-label" type="radio" name="return_label" value="2"/>
+              <label for="digital-label">
+                <div class="label-image"><img src="../img/digital-label.png" alt=""/></div>
+                <div class="label-info"><span>Digital Label</span><span>You downloaded a digital label from the retailer</span></div>
+              </label>
+              <input id="amazon-qr-code" type="radio" name="return_label" value="3"/>
+              <label for="amazon-qr-code">
+                <div class="label-image"><img src="../img/amazon-qr-code.png" alt=""/></div>
+                <div class="label-info"><span>Amazon QR Code</span><span>You chose UPS store drop off & have QR code</span></div>
+              </label>
+            </div>
+          </div>
+          <div class="return-label-question"><span>Do you need a box for <u>Package 1</u>?</span>
+            <div>
+              <input type="radio" name="box-needed" id="yes" value="1" checked="checked"/>
+              <label for="yes">Yes</label>
+            </div>
+            <div>
+              <input type="radio" name="box-needed" id="no" value="2"/>
+              <label for="no">No</label>
+            </div>
+          </div>
+          <div class="field">
+            <div class="label"><span>Briefly describe the item you’re returning in <u>package 1</u>: <em>Be specific (i.e. blue shirt, iPhone, blender).</em></span></div>
+            <div class="input-block">
+              <div class="input">
+                <input type="text" placeholder=""/>
+              </div>
+            </div>
+          </div>
+          <div class="formset-buttons"><a class="back" href="./schedule-your-pickup.html">Back</a><a class="next" href="./pickup-method.html">Next</a></div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

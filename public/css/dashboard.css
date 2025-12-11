@@ -1,0 +1,894 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #F7FAFC;
+  position: relative;
+}
+
+.dashboard {
+  width: 100%;
+  height: 100vh;
+}
+@media screen and (max-width: 425px) {
+  .dashboard {
+    display: none;
+  }
+}
+.dashboard .dashboard__container {
+  width: 100%;
+  height: 90%;
+  display: flex;
+  flex-direction: row;
+  overflow-y: scroll;
+}
+.dashboard .dashboard__container .dashboard__sidebar {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  background-color: #30404F;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+}
+.dashboard .dashboard__container .dashboard__sidebar .dashboard__logo {
+  width: 170px;
+  margin: 15px auto 60px auto;
+}
+.dashboard .dashboard__container .dashboard__sidebar .dashboard__logo img {
+  width: 100%;
+  vertical-align: bottom;
+}
+.dashboard .dashboard__container .dashboard__sidebar .dashboard__nav {
+  height: 100%;
+}
+.dashboard .dashboard__container .dashboard__sidebar .dashboard__nav nav a {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  color: white;
+  padding: 15px 50px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  transition: all ease-in-out 0.1s;
+}
+@media screen and (max-width: 1024px) {
+  .dashboard .dashboard__container .dashboard__sidebar .dashboard__nav nav a {
+    padding: 15px 50px 15px 25px;
+  }
+}
+.dashboard .dashboard__container .dashboard__sidebar .dashboard__nav nav a.active {
+  background-color: #4BD1A0;
+}
+.dashboard .dashboard__container .dashboard__sidebar .dashboard__nav nav a:hover {
+  background-color: #5fd6ab;
+}
+.dashboard .dashboard__container .dashboard__sidebar .dashboard__nav nav a:last-of-type {
+  position: absolute;
+  bottom: 0;
+}
+.dashboard .dashboard__container .dashboard__sidebar .dashboard__nav nav a img {
+  margin-right: 15px;
+  vertical-align: middle;
+}
+.dashboard .dashboard__container .dashboard__content {
+  width: 100%;
+  padding: 50px 25px;
+  display: flex;
+}
+@media screen and (max-width: 1024px) {
+  .dashboard .dashboard__container .dashboard__content {
+    flex-direction: column;
+  }
+}
+.dashboard .dashboard__container .dashboard__content .container,
+.dashboard .dashboard__container .dashboard__content .container__column {
+  width: 100%;
+  height: 100%;
+  background-color: white;
+  border-radius: 20px;
+  border: 1px solid #E3E3E3;
+  box-shadow: 0 4px 11px rgba(0, 0, 0, 0.05);
+  padding: 50px;
+}
+@media screen and (max-width: 1024px) {
+  .dashboard .dashboard__container .dashboard__content .container,
+.dashboard .dashboard__container .dashboard__content .container__column {
+    height: auto;
+  }
+}
+.dashboard .dashboard__container .dashboard__content .container .heading,
+.dashboard .dashboard__container .dashboard__content .container__column .heading {
+  margin-bottom: 30px;
+}
+.dashboard .dashboard__container .dashboard__content .container .heading h1,
+.dashboard .dashboard__container .dashboard__content .container__column .heading h1 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 25px;
+  color: #2B2C43;
+}
+.dashboard .dashboard__container .dashboard__content .container .table table,
+.dashboard .dashboard__container .dashboard__content .container__column .table table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+.dashboard .dashboard__container .dashboard__content .container .table table tr:nth-child(even),
+.dashboard .dashboard__container .dashboard__content .container__column .table table tr:nth-child(even) {
+  background-color: #F4F4F4;
+}
+.dashboard .dashboard__container .dashboard__content .container .table table tr th,
+.dashboard .dashboard__container .dashboard__content .container__column .table table tr th {
+  font-size: 12px;
+}
+.dashboard .dashboard__container .dashboard__content .container .table table tr td,
+.dashboard .dashboard__container .dashboard__content .container__column .table table tr td {
+  font-size: 10px;
+}
+.dashboard .dashboard__container .dashboard__content .container .table table tr th,
+.dashboard .dashboard__container .dashboard__content .container .table table tr td,
+.dashboard .dashboard__container .dashboard__content .container__column .table table tr th,
+.dashboard .dashboard__container .dashboard__content .container__column .table table tr td {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  text-align: left;
+  padding: 8px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form,
+.dashboard .dashboard__container .dashboard__content .container__column .form {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-column-gap: 15px;
+}
+@media screen and (max-width: 1024px) {
+  .dashboard .dashboard__container .dashboard__content .container .form,
+.dashboard .dashboard__container .dashboard__content .container__column .form {
+    grid-template-columns: auto;
+  }
+}
+.dashboard .dashboard__container .dashboard__content .container .form.uneven--grid,
+.dashboard .dashboard__container .dashboard__content .container__column .form.uneven--grid {
+  grid-template-columns: 60% 40% !important;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field {
+  margin-bottom: 15px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field .field-group,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field .field-group {
+  display: block;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field label,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field label {
+  display: block;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #626374;
+  margin-bottom: 10px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field input[type=text],
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field input[type=email],
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field input[type=text],
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field input[type=email] {
+  background-color: #F7F7F9;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field input[type=text]:focus,
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field input[type=email]:focus,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field input[type=text]:focus,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field input[type=email]:focus {
+  outline: none;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field input[type=text]::placeholder,
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field input[type=email]::placeholder,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field input[type=text]::placeholder,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field input[type=email]::placeholder {
+  color: #BFBFBF;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field a,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field a {
+  display: block;
+  color: #3447F7;
+  text-decoration: none;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field input[type=submit],
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field input[type=submit] {
+  background-color: #3447F7;
+  border: none;
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  float: right;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field.field--medium input[type=text],
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field.field--medium input[type=email],
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field.field--medium input[type=text],
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field.field--medium input[type=email] {
+  width: 300px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field.field--block input[type=text],
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field.field--block input[type=email],
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field.field--block input[type=text],
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field.field--block input[type=email] {
+  width: 100%;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .field.field--block a,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .field.field--block a {
+  display: block;
+  color: #3447F7;
+  text-decoration: none;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .switch,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .switch {
+  width: auto;
+  margin: 0 auto 20px auto;
+  display: inline-block;
+  background-color: #EDEDED;
+  border-radius: 100px;
+  padding: 3px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .switch input[type=radio],
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .switch input[type=radio] {
+  display: none;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .switch input[type=radio]:checked + label,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .switch input[type=radio]:checked + label {
+  background-color: white;
+  border-radius: 100px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .switch input[type=radio]:checked + label > span:last-of-type,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .switch input[type=radio]:checked + label > span:last-of-type {
+  color: #F5962A;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .switch label,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .switch label {
+  display: inline-block;
+  cursor: pointer;
+  text-align: center;
+  padding: 5px 40px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .switch label span,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .switch label span {
+  display: block;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #258C91;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .switch label span:last-of-type,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .switch label span:last-of-type {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner {
+  border: 1px solid #EBEDEE;
+  border-radius: 20px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .checklist,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .checklist {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .checklist ul,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .checklist ul {
+  list-style-type: none;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .checklist ul li,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .checklist ul li {
+  margin-bottom: 25px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #BFBFBF;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .checklist ul li img,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .checklist ul li img {
+  margin-right: 15px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .banner,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .banner {
+  width: 277px;
+  height: auto;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  background-color: #2BA3A0;
+  background-image: url("../img/subscription-vector.png");
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .banner .subscription-price span,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .banner .subscription-price span {
+  vertical-align: middle;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .banner .subscription-price span:first-of-type,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .banner .subscription-price span:first-of-type {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 40px;
+  color: white;
+  margin-right: 5px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .banner .subscription-price span:last-of-type,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .banner .subscription-price span:last-of-type {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: #FFBC70;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .banner .subscription-type,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .banner .subscription-type {
+  margin-bottom: 30px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .banner .subscription-type span,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .banner .subscription-type span {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 17px;
+  color: white;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .subscription__banner .banner a.select-plan,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .subscription__banner .banner a.select-plan {
+  padding: 10px 30px;
+  border-radius: 100px;
+  background-color: #3447F7;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: white;
+  text-decoration: none;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .frequent-question:first-of-type,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .frequent-question:first-of-type {
+  margin-top: 75px;
+  margin-bottom: 30px;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .frequent-question span,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .frequent-question span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  display: block;
+  color: #989898;
+}
+.dashboard .dashboard__container .dashboard__content .container .form .form__column .frequent-question span:first-of-type,
+.dashboard .dashboard__container .dashboard__content .container__column .form .form__column .frequent-question span:first-of-type {
+  color: #626374;
+}
+.dashboard .dashboard__container .dashboard__content .container__column {
+  margin-right: 15px;
+}
+.dashboard .dashboard__container .dashboard__content .container__column:first-of-type {
+  width: 55%;
+}
+@media screen and (max-width: 1024px) {
+  .dashboard .dashboard__container .dashboard__content .container__column:first-of-type {
+    margin-bottom: 20px;
+    width: 100%;
+  }
+}
+.dashboard .dashboard__container .dashboard__content .container__column:last-of-type {
+  width: 65%;
+  height: -webkit-fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+@media screen and (max-width: 1024px) {
+  .dashboard .dashboard__container .dashboard__content .container__column:last-of-type {
+    width: 100%;
+  }
+}
+.dashboard .dashboard__container .dashboard__content .container__column .subscription span {
+  display: block;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #626374;
+  margin-bottom: 10px;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .subscription a {
+  display: inline-block;
+  color: #3447F7;
+  text-decoration: none;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  margin: 15px 0 0 15px;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .subscription .need-to-know {
+  margin: 25px 0;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .subscription .need-to-know > span {
+  color: #989898;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .subscription .need-to-know > span:first-of-type {
+  color: #626374;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .wallet,
+.dashboard .dashboard__container .dashboard__content .container__column .current-subscription {
+  display: flex;
+  justify-content: space-between;
+  background-color: #F7F7FA;
+  border: 1px solid #F3F3F3;
+  padding: 20px;
+  border-radius: 10px;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .wallet div span,
+.dashboard .dashboard__container .dashboard__content .container__column .current-subscription div span {
+  display: block;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .wallet div span:first-of-type,
+.dashboard .dashboard__container .dashboard__content .container__column .current-subscription div span:first-of-type {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #258C91;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .wallet div span:nth-of-type(2),
+.dashboard .dashboard__container .dashboard__content .container__column .current-subscription div span:nth-of-type(2) {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #626374;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .wallet > span,
+.dashboard .dashboard__container .dashboard__content .container__column .current-subscription > span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 25px;
+  color: #30404F;
+  margin-bottom: 30px;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .rewards__heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .rewards__heading img {
+  margin-bottom: 25px;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .rewards__heading span {
+  display: block;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .rewards__heading span:first-of-type {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 25px;
+  color: #258C91;
+  margin-bottom: 10px;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .rewards__heading span:last-of-type {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #626374;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group {
+  display: flex;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group--other {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group--other input[type=text]::placeholder {
+  color: #30404F !important;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group--other input[type=submit].gray {
+  background-color: #F7F7F7;
+  border: 1px solid #BFBFBF;
+  color: #4BD1A0;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group,
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group--other {
+  align-items: center;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group span,
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group--other span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #4BD1A0;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group input[type=text],
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group--other input[type=text] {
+  border: 1px solid #BFBFBF;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 10px;
+  width: 100%;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group input[type=text]::placeholder,
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group--other input[type=text]::placeholder {
+  color: #BFBFBF;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group input[type=text]:focus,
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group--other input[type=text]:focus {
+  outline: none;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group input[type=submit],
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .input__group--other input[type=submit] {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: white;
+  background-color: #3447F7;
+  border-radius: 5px;
+  border: none;
+  padding: 10px 40px;
+  cursor: pointer;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .separator {
+  text-align: center;
+  border-top: 1px solid #BFBFBF;
+  margin: 30px 0 15px 0;
+}
+.dashboard .dashboard__container .dashboard__content .container__column .rewards .separator span {
+  top: -10px;
+  position: relative;
+  display: inline;
+  background-color: white;
+  padding: 0 15px;
+  color: #BFBFBF;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+}
+.dashboard .dashboard__footer {
+  width: 100%;
+  height: 10%;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+}
+.dashboard .dashboard__footer span {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #BFBFBF;
+  margin-right: 60px;
+}
+.dashboard .dashboard__footer span b {
+  color: #626374;
+}
+@media screen and (max-width: 1024px) {
+  .dashboard .dashboard__footer span b {
+    display: block;
+  }
+}
+.dashboard .dashboard__footer nav a {
+  font-family: "Raleway", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  text-decoration: none;
+  margin-right: 50px;
+  color: #626374;
+}
+
+.dashboard__mobile {
+  padding: 0 20px 20px 20px;
+  display: none;
+}
+@media screen and (max-width: 425px) {
+  .dashboard__mobile {
+    display: block;
+  }
+}
+.dashboard__mobile .dashboard__mobile__navbar {
+  width: 100%;
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0 40px 0;
+}
+.dashboard__mobile .dashboard__mobile__navbar .dashboard__mobile__navbar--hamburger {
+  display: inline-block;
+  position: absolute;
+  left: 20px;
+}
+.dashboard__mobile .dashboard__mobile__navbar .dashboard__mobile__navbar--hamburger a {
+  display: inline-block;
+}
+.dashboard__mobile .dashboard__mobile__navbar .dashboard__mobile__navbar--logo {
+  width: 120px;
+  display: inline-block;
+}
+.dashboard__mobile .dashboard__mobile__navbar .dashboard__mobile__navbar--logo a img {
+  width: 100%;
+  vertical-align: bottom;
+}
+.dashboard__mobile .dashboard__mobile__heading {
+  margin: 0 0 10px 0;
+}
+.dashboard__mobile .dashboard__mobile__heading h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 25px;
+  color: #30404F;
+}
+.dashboard__mobile .dashboard__mobile__card {
+  background-color: white;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  margin: 0 0 15px 0;
+  padding: 15px;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--info {
+  display: flex;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--info div {
+  margin: 0 15px 0 0;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--info div span {
+  display: block;
+  font-family: "Open Sans";
+  font-weight: 400;
+  font-size: 12px;
+  color: #9D9D9D;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--info div span:first-of-type {
+  font-family: "Open Sans";
+  font-weight: 600;
+  font-size: 15px;
+  color: #30404F;
+  margin: 0 0 5px 0;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--subscription {
+  display: flex;
+  justify-content: space-between;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--subscription .subscription-type span {
+  display: block;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--subscription .subscription-type span:first-of-type {
+  font-family: "Open Sans";
+  font-weight: 700;
+  font-size: 20px;
+  color: #30404F;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--subscription .subscription-type span:last-of-type {
+  font-family: "Open Sans";
+  font-weight: 400;
+  font-size: 15px;
+  color: #ADB3BE;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--subscription .ammount span {
+  text-align: right;
+  font-family: "Open Sans";
+  font-weight: 700;
+  font-size: 30px;
+  color: #4BD1A0;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--package .package-info {
+  display: flex;
+  margin: 0 0 20px 0;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--package .package-info .icon {
+  margin: 0 15px 0 0;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--package .package-info div span {
+  display: block;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--package .package-info div span:first-of-type {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  color: #30404F;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--package .package-info div span:last-of-type {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #626374;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--package ul {
+  list-style-type: none;
+  margin: 0 0 0 10px;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--package ul li {
+  margin: 0 0 15px 0;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #969696;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--content .card--package ul li img {
+  margin: 0 25px 0 0;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--button {
+  margin: 20px 0 0 0;
+}
+.dashboard__mobile .dashboard__mobile__card .dashboard__mobile__card--button a {
+  width: 100%;
+  display: block;
+  background-color: #4BD1A0;
+  border-radius: 5px;
+  padding: 20px 0;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+}
+.dashboard__mobile .dashboard__mobile__switch {
+  width: 100%;
+  background-color: #EBEBEB;
+  margin: 0 0 10px 0;
+  padding: 2px;
+  border-radius: 10px;
+}
+.dashboard__mobile .dashboard__mobile__switch a {
+  display: inline-block;
+  width: 50%;
+  padding: 15px 0;
+  text-align: center;
+  color: #258C91;
+  text-decoration: none;
+  border-radius: 10px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+}
+.dashboard__mobile .dashboard__mobile__switch a.selected {
+  background-color: white;
+}
+
+.dashboard__mobile__footer__nav {
+  margin: 200px 0 0 0;
+  display: none;
+}
+@media screen and (max-width: 425px) {
+  .dashboard__mobile__footer__nav {
+    display: block;
+  }
+}
+.dashboard__mobile__footer__nav nav a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: white;
+  text-decoration: none;
+  padding: 20px 0;
+}
+.dashboard__mobile__footer__nav nav a:first-of-type {
+  background-color: #49CAB3;
+}
+.dashboard__mobile__footer__nav nav a:last-of-type {
+  background-color: #5CDCC5;
+}
+.dashboard__mobile__footer__nav nav a img {
+  margin: 0 10px 0 0;
+}
+
+.dashboard__modal {
+  width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.dashboard__modal .modal__close {
+  position: absolute;
+  top: 15px;
+  right: 50px;
+}
+.dashboard__modal .modal__close a {
+  display: block;
+  font-size: 3rem;
+  text-decoration: none;
+  color: inherit;
+}
+.dashboard__modal .modal__navbar {
+  width: 1200px;
+  margin: 20px auto 50px auto;
+}
+.dashboard__modal .modal__navbar a {
+  display: inline-block;
+  width: 150px;
+}
+.dashboard__modal .modal__navbar a img {
+  width: 100%;
+}
+.dashboard__modal .modal__heading {
+  text-align: center;
+}
+.dashboard__modal .modal__heading h1 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #2B2C43;
+  margin: 0 0 20px 0;
+}
+.dashboard__modal .modal__heading span {
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  color: #626374;
+}
+.dashboard__modal .modal__image {
+  margin: 75px 0;
+}
+.dashboard__modal .modal__image img {
+  width: 137px;
+  height: 137px;
+  vertical-align: bottom;
+}
+.dashboard__modal .modal__text {
+  margin: 0 0 20px 0;
+  text-align: center;
+}
+.dashboard__modal .modal__text span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #626374;
+  line-height: 22px;
+}
+.dashboard__modal .modal__button {
+  margin: 0 0 25px 0;
+}
+.dashboard__modal .modal__button a {
+  width: 300px;
+  display: inline-block;
+  border-radius: 5px;
+  background-color: #4BD1A0;
+  padding: 15px;
+  text-decoration: none;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: white;
+  text-align: center;
+}
+.dashboard__modal .modal__copyright {
+  text-align: center;
+  margin: 0 0 40px 0;
+}
+.dashboard__modal .modal__copyright span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 10px;
+  color: #626374;
+}

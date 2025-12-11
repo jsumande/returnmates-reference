@@ -1,0 +1,70 @@
+.partners
+	.partners__container
+		width: 1131px
+		margin: 0 auto
+		border-top: 1px solid #B8B8B8
+		border-bottom: 1px solid #B8B8B8
+		text-align: center
+		padding: 30px 0 70px 0
+
+		@media screen and (max-width: 1024px)
+			width: 100%
+			padding: 30px 50px 70px 50px
+
+		@media screen and (max-width: 768px)
+			width: 100%
+			padding: 30px 50px 70px 50px
+
+		@media screen and (max-width: 425px)
+			padding: 50px
+			height: 240px
+			border: none
+
+		span
+			font-family: 'Open Sans', sans-serif
+			font-size: 15px
+			margin: 0 0 60px 0
+			display: block
+
+			@media screen and (max-width: 425px)
+				color: #258C91
+				margin: 0 0 20px 0
+
+		.brand-logos
+			width: 830px
+			margin: 0 auto
+			display: flex
+			flex-direction: row
+			flex-wrap: wrap
+			align-items: center
+
+			@media screen and (max-width: 768px)
+				transform: scale(.8)
+				transform-origin: top left
+
+			@media screen and (max-width: 425px)
+				transform: scale(.4)
+				transform-origin: top left
+
+			@media screen and (max-width: 375px)
+				position: relative
+				margin-left: -22px
+
+			@media screen and (max-width: 320px)
+				position: relative
+				transform: scale(0.33)
+
+			.brand__logo
+				width: 164px
+				filter: grayscale(100%)
+				opacity: .4
+				transition: all ease-in-out .1s
+
+				&:hover
+					filter: grayscale(0)
+					opacity: 1
+				
+				img
+					width: 100%
+					vertical-align: bottom
+					margin-top: 50px

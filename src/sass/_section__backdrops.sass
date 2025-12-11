@@ -1,0 +1,59 @@
+.backdrop__left
+	width: 256px
+	height: 290px
+	position: absolute
+	left: -75px
+	background-image: url('../img/backdrop-small-2x.png')
+	background-repeat: no-repeat
+	margin: auto 0
+	top: 0
+	bottom: 0
+
+	@media screen and (max-width: 425px)
+		display: none
+		
+.backdrop__left--mobile
+	width: 108px
+	height: 174px
+	position: absolute
+	top: 100px
+	left: 0
+	bottom: 0
+	display: none
+	background-image: url('../img/backdrop-left-mobile.png')
+	background-repeat: no-repeat
+
+	@media screen and (max-width: 425px)
+		display: inline-block
+
+.backdrop__right
+	width: 796px
+	height: 641px
+	position: absolute
+	right: 0
+	background-image: url('../img/background.png')
+	background-repeat: no-repeat
+
+	@media screen and (max-width: 1024px)
+		// right: -260px
+		width: 600px
+
+	@media screen and (max-width: 768px)
+		// right: -300px
+		width: 480px
+
+	@media screen and (max-width: 425px)
+		display: none
+
+.backdrop__right--mobile
+	background-image: url('../img/backdrop-right-mobile.png')
+	background-repeat: no-repeat
+	width: 353px
+	height: 616px
+	position: absolute
+	top: 170px
+	right: 0
+	display: none
+
+	@media screen and (max-width: 425px)
+		display: inline-block

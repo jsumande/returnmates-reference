@@ -1,0 +1,731 @@
+*
+  box-sizing: border-box
+  margin: 0
+  padding: 0
+  
+body
+  background-color: #F7FAFC
+
+.formset-buttons
+  display: flex
+
+  @media screen and (max-width: 425px)
+    flex-direction: column-reverse
+
+.formset__container
+  width: 100%
+  height: 100%
+  display: flex
+  flex-direction: row
+  margin-bottom: 45px
+
+  .sidebar
+    width: 40%
+    height: 100vh
+
+    @media screen and (max-width: 425px)
+      display: none
+
+    .logo
+      width: 215px
+      margin: 15px auto 35px auto
+      position: relative
+      left: -45px
+
+      a
+        display: inline-block
+        img
+          width: 100%
+          vertical-align: bottom
+
+    .form__steps
+      width: 280px
+      margin: 0 auto
+      position: relative
+
+      .dotted-line
+        position: absolute
+        border-left: 1px solid #4BD1A0
+        border-left-style: dotted
+        height: 80%
+        top: 16px
+        left: 12px
+        z-index: -1
+
+      .form__step
+        display: flex
+
+        .indicator
+          margin-right: 15px
+
+          .indicator__icon--checked
+            background-image: url('../img/checked-icon.png')
+            width: 26px
+            height: 26px
+
+          .indicator__icon--unchecked
+            background-image: url('../img/unchecked-icon.png')
+            width: 26px
+            height: 26px
+        
+        .form__step--description
+          margin-bottom: 20px
+
+          span
+            display: inline-block
+
+            &:first-of-type
+              font-family: 'Open Sans', sans-serif
+              font-size: 14px
+              font-weight: 600
+              color: #30404F
+              margin: 4px 0
+
+            &:nth-of-type(2)
+              font-family: 'Open Sans', sans-serif
+              font-size: 10px
+              font-weight: 600
+              color: #989898
+
+          .no-of-packages
+            margin-top: 10px
+
+            .small-indicator-icon--checked
+              display: inline-block
+              vertical-align: middle
+              width: 12px
+              height: 12px
+              margin-right: 10px
+              background-image: url('../img/checked-icon-small.png')
+
+            .small-indicator-icon--unchecked
+              display: inline-block
+              vertical-align: middle
+              width: 12px
+              height: 12px
+              margin-right: 10px
+              background-image: url('../img/unchecked-icon-small.png')
+            
+            span
+              font-family: 'Open Sans', sans-serif
+              font-size: 10px
+              font-weight: 600
+              color: #989898
+    
+  .contents
+    width: 60%
+    padding: 70px
+    background-color: white
+    border-bottom-left-radius: 75px
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 5%)
+
+    @media screen and (max-width: 425px)
+      background-color: inherit
+      box-shadow: none
+      width: 100%
+      padding: 0 25px 25px 25px
+
+    .logo--mobile
+      width: 120px
+      margin: 0 auto 40px auto
+      display: none
+
+      a
+        display: inline-block
+        img
+          width: 100%
+          vertical-align: bottom
+
+      @media screen and ( max-width: 425px )
+        display: block
+
+    .progress-circle
+      display: none // hidden on desktop
+      width: 50px
+      height: 50px
+      position: absolute
+      top: 50px
+      right: 20px
+
+      @media screen and (max-width:425px)
+        display: block
+
+    .heading
+      margin-bottom: 30px
+      
+      @media screen and (max-width:425px)
+        display: none
+
+      h1
+        font-family: 'Open Sans', sans-serif
+        font-size: 20px
+        font-weight: 400
+        color: #258C91
+        margin-bottom: 5px
+
+      span
+        font-family: 'Open Sans', sans-serif
+        font-size: 12px
+        font-weight: 400
+        color: #9B9B9B
+
+    .heading--mobile
+      display: none
+      text-align: center
+      margin: 0 0 20px 0
+
+      @media screen and (max-width:425px)
+        display: block
+
+      h1
+        font-family: 'Poppins', sans-serif
+        font-weight: 600
+        font-size: 20px
+        color: #30404F
+
+      span
+        font-family: 'Open Sans', sans-serif
+        font-weight: 600
+        font-size: 10px
+        color: #258C91
+
+    // PERSONAL INFORMATION PAGE
+    .field
+      display: flex
+      flex-direction: column
+      margin-bottom: 30px
+
+      @media screen and (max-width: 425px)
+        border-radius: 10px
+        background-color: white
+        padding: 25px
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 5%)
+
+      .input-inline
+        margin: 0 0 15px 0
+        display: flex
+        flex-direction: row
+
+        @media screen and (max-width: 425px)
+          margin: 0
+          flex-direction: column
+
+        & > .input
+          margin: 0 15px 0 0
+
+          @media screen and (max-width: 425px)
+            margin: 0 0 10px 0
+
+      .input-block
+        width: 100%
+        margin: 0 0 15px 0
+        display: flex
+        flex-direction: column
+
+        & > .input
+          width: 100%
+
+      .label
+        span
+          display: block
+          font-family: 'Open Sans', sans-serif
+          font-size: 12px
+          font-weight: 600
+          color: #626374
+          margin-bottom: 10px
+
+          @media screen and (max-width: 425px)
+            color: #4BD1A0
+
+          em
+            font-size: 10px
+            font-weight: 400
+
+            @media screen and (max-width: 425px)
+              color: #626374
+
+      .input
+        width: 30%
+
+        @media screen and (max-width: 425px)
+          width: 100%
+          margin: 0 0 15px 0
+
+        &.has-error
+          input[type="text"],
+          textarea
+            border: 1px solid #b00020
+
+          & > .validation__message
+            display: block
+
+        input[type="text"]
+          width: 100%
+          font-family: 'Open Sans', sans-serif
+          font-size: 12px
+          font-weight: 600
+          padding: 15px 25px
+          border-radius: 10px
+          border: none
+          background-color: #F7F7F9
+
+          @media screen and (max-width: 425px)
+            width: 100%
+            background-color: #F7F7F9
+            border: none
+          
+          &::placeholder
+            color: #BFBFBF
+
+            @media screen and (max-width:425px)
+              color: #858699
+
+          &:focus
+            outline: none
+            
+        textarea
+          width: 100%
+          padding: 5px 5px 5px 0
+          border-top: none
+          border-left: none
+          border-right: none
+
+          @media screen and (max-width: 425px)
+            padding: 15px 25px
+            border-radius: 10px
+            border: none
+            background-color: #F7F7F9
+
+          &:focus
+            outline: none
+
+        .validation__message
+          display: none
+          font-family: 'Open Sans', sans-serif
+          font-size: small
+
+          small
+            display: block
+            margin: 2px 0 0 5px
+            color: #b00020
+
+    input[type="submit"]
+      padding: 15px 30px
+      margin-right: 15px
+      border: none
+      background-color: #3447F7
+      color: white
+      border-radius: 5px
+      font-family: 'Open Sans', sans-serif
+      font-size: 15px
+      font-weight: 600
+      cursor: pointer
+
+      @media screen and (max-width: 425px)
+        width: 100%
+
+    a.next,
+    a.back
+      padding: 15px 30px
+      margin-right: 15px
+      border: none
+      background-color: #3447F7
+      color: white
+      border-radius: 5px
+      font-family: 'Open Sans', sans-serif
+      font-size: 15px
+      font-weight: 600
+      text-decoration: none
+
+      @media screen and (max-width: 425px)
+        width: 100%
+        display: block
+        text-align: center
+        margin-bottom: 15px
+
+    // SECOND PAGE
+
+    .calendar-placeholder
+      margin: 0 0 70px 0
+
+      @media screen and (max-width: 425px)
+        width: 100%
+        background-color: white
+        border-radius: 10px
+        display: flex
+        flex-direction: column
+        justify-content: center
+        align-items: center
+        text-align: center
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 5%)
+        padding: 25px 0 0 0
+
+      .calendar
+        width: 283px
+        height: 277px
+        background-image: url('../img/calendar-design.png')
+        background-size: 100%
+
+        @media screen and (max-width: 425px)
+          margin: 0 0 32px 0
+
+      & > span
+        display: none
+        font-family: 'Open Sans', sans-serif
+        font-weight: 600
+        font-size: 12px
+        color: #4BD1A0
+        margin: 0 0 34px 0
+
+        @media screen and (max-width: 425px)
+          display: block
+
+    // PACKAGE INFORMATION PAGE
+    .selection
+      margin-bottom: 150px
+
+      @media screen and (max-width: 425px)
+        border-radius: 10px
+        background-color: white
+        padding: 25px
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 5%)
+      
+      .select
+        margin: 0 0 20px 0
+
+        @media screen and (max-width: 425px)
+          margin: 0 0 10px 0
+
+        input[type="radio"]
+          vertical-align: middle
+          margin-right: 10px
+          cursor: pointer
+          visibility: hidden
+
+          @media screen and (max-width: 425px)
+            display: none
+
+            &:checked+label
+              background-color: #49CAB3
+              color: white
+
+          &:after
+            content: ''
+            width: 15px
+            height: 15px
+            border-radius: 15px
+            border: 2px solid #626374
+            top: -2px
+            left: -1px
+            position: relative
+            background-color: white
+            display: inline-block
+            visibility: visible
+
+          &:checked:after
+            content: ''
+            width: 15px
+            height: 15px
+            border-radius: 15px
+            top: -2px
+            left: -1px
+            position: relative
+            background-color: #49CAB3
+            display: inline-block
+            border: 2px solid #49CAB3
+
+        label
+          font-family: 'Open Sans', sans-serif
+          font-weight: 600
+          font-size: 12px
+          color: #626374
+          cursor: pointer
+
+          @media screen and (max-width: 425px)
+            text-align: center
+            display: block
+            background-color: #F7F7F9
+            border-radius: 5px
+            padding: 15px 0
+            color: #858699
+
+          span
+            @media screen and (max-width: 425px)
+              display: none
+    
+    .return-label
+      // @media screen and (max-width: 425px)
+      //   border-radius: 10px
+      //   background-color: white
+      //   padding: 25px
+      //   box-shadow: 0 4px 10px rgba(0, 0, 0, 5%)
+      //   margin: 0 0 30px 0
+
+      span
+        display: block
+        font-family: 'Open Sans', sans-serif
+        font-weight: 600
+        font-size: 12px
+        color: #626374
+        margin-bottom: 10px
+
+        @media screen and (max-width:425px)
+          display: none
+
+      .return-label-selection
+        display: grid
+        grid-template-columns: auto auto auto
+        grid-column-gap: 15px
+        margin-bottom: 60px
+
+        @media screen and (max-width: 425px)
+          display: flex
+          flex-direction: column
+          margin: 0
+
+        input[type="radio"]
+          display: none
+
+          &:checked + label
+            background-color: #4BD1A0
+
+          &:checked + label .label-info span
+            color: white
+
+        label
+          display: flex
+          border: 1px solid #E1E1E1
+          border-radius: 10px
+          padding: 20px
+          box-shadow: 0 4px 7px rgba(0, 0, 0, 11%)
+          cursor: pointer
+          transition: all ease-in-out .1s
+
+          @media screen and (max-width:425px)
+            margin: 0 0 15px 0
+
+          &:hover
+            background-color: #4BD1A0
+
+          .label-image
+            width: 40px
+            height: 40px
+            margin-right: 10px
+
+            img
+              width: 100%
+              vertical-align: bottom
+
+          .label-info
+            span
+              display: block
+
+              &:first-of-type
+                font-family: 'Open Sans', sans-serif
+                font-weight: 700
+                font-size: 13px
+                color: #30404F
+                margin-bottom: 12px
+
+              &:nth-of-type(2)
+                font-family: 'Open Sans', sans-serif
+                font-weight: 400
+                font-size: 10px
+                color: #626374
+              
+    .return-label-question
+      margin-bottom: 30px
+
+      @media screen and (max-width: 425px)
+        display: inline-block
+        width: 100%
+        border-radius: 10px
+        background-color: white
+        padding: 25px
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 5%)
+
+      span
+        display: inline-block
+        font-family: 'Open Sans', sans-serif
+        font-size: 12px
+        font-weight: 600
+        color: #626374
+        margin-bottom: 10px
+
+        u
+          color: #49CAB3
+
+      div
+        display: flex
+        align-items: center
+        margin: 0 0 10px 0
+
+        @media screen and (max-width:425px)
+          display: flex
+          background: #EBEBEB
+          border-top-left-radius: 10px
+          border-bottom-left-radius: 10px
+          padding: 3px
+          width: 50%
+          float: left
+
+          &:last-of-type
+            border-top-left-radius: 0
+            border-bottom-left-radius: 0
+            border-top-right-radius: 10px
+            border-bottom-right-radius: 10px
+        
+        label
+          display: block
+          font-family: 'Open Sans', sans-serif
+          font-weight: 600
+          font-size: 12px
+          color: #626374
+          padding: 5px 0 0 0
+
+          &:hover
+            cursor: pointer
+
+          @media screen and (max-width:425px)
+            width: 100%
+            text-align: center
+            margin: 0
+            border-radius: 10px
+            padding: 10px 0
+
+        input[type="radio"]
+          vertical-align: middle
+          margin-right: 10px
+          cursor: pointer
+
+          @media screen and (max-width:425px)
+            display: none
+            &:checked+label
+              background: white
+
+          &:checked + label
+            color: #49CAB3
+
+          &:after
+            content: ''
+            width: 15px
+            height: 15px
+            border-radius: 15px
+            border: 2px solid #626374
+            top: -2px
+            left: -1px
+            position: relative
+            background-color: white
+            display: inline-block
+            visibility: visible
+
+          &:checked:after
+            content: ''
+            width: 15px
+            height: 15px
+            border-radius: 15px
+            top: -2px
+            left: -1px
+            position: relative
+            background-color: #49CAB3
+            display: inline-block
+            border: 2px solid #49CAB3
+
+    .question
+      input[type="file"]
+        font-family: 'Open Sans', sans-serif
+        font-weight: 400
+        font-size: 14px
+
+    .field
+      .label
+        @media screen and (max-width: 425px)
+          max-width: 250px
+
+        span
+          font-family: 'Open Sans', sans-serif
+          font-weight: 600
+          font-size: 12px
+          color: #30404F
+
+          @media screen and (max-width: 425px)
+            font-size: 14px
+
+          u
+            color: #49CAB3
+            
+          em
+            color: #BFBFBF
+
+            @media screen and (max-width: 425px)
+              display: block
+              font-size: 12px
+              margin: 6px 0 0 0
+
+    // FOURTH PAGE
+
+    .pickup-method-heading
+      @extend .heading
+      margin: 0 0 56px 0
+
+    .heading--mobile
+      margin: 0 0 54px 0
+
+    .pickup-method-container
+      @media screen and (max-width:425px)
+        border-radius: 10px
+        background-color: inherit
+        padding: 0
+        box-shadow: none
+
+      .select-pickup-method
+        margin-bottom: 160px 
+
+        .pickup-method
+          margin-bottom: 15px
+
+          input[type="radio"]
+            display: none
+            
+            &:checked + label
+              background-color: #4BD1A0
+
+            &:checked + label .description span
+              color: white
+
+          label
+            width: 370px
+            display: flex
+            flex-direction: row
+            padding: 20px
+            box-shadow: 0 4px 7px rgba(0, 0, 0, 10%)
+            border-radius: 10px
+            border: 1px solid #F3F3F3
+            transition: all ease-in-out .1s
+
+            @media screen and (max-width:425px)
+              width: 100%
+
+            &:hover 
+              cursor: pointer
+              background-color: #4BD1A0
+
+            .icon
+              margin-right: 20px
+
+            .description
+              span
+                display: inline-block
+
+                &:first-of-type
+                  font-family: 'Open Sans', sans-serif
+                  font-weight: 700
+                  font-size: 13px
+                  color: #30404F
+
+                &:nth-of-type(2)
+                  font-family: 'Open Sans', sans-serif
+                  font-weight: 400
+                  font-size: 10px
+                  color: #626374
+                  

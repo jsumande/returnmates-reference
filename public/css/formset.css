@@ -1,0 +1,790 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #F7FAFC;
+}
+
+.formset-buttons {
+  display: flex;
+}
+@media screen and (max-width: 425px) {
+  .formset-buttons {
+    flex-direction: column-reverse;
+  }
+}
+
+.formset__container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 45px;
+}
+.formset__container .sidebar {
+  width: 40%;
+  height: 100vh;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .sidebar {
+    display: none;
+  }
+}
+.formset__container .sidebar .logo {
+  width: 215px;
+  margin: 15px auto 35px auto;
+  position: relative;
+  left: -45px;
+}
+.formset__container .sidebar .logo a {
+  display: inline-block;
+}
+.formset__container .sidebar .logo a img {
+  width: 100%;
+  vertical-align: bottom;
+}
+.formset__container .sidebar .form__steps {
+  width: 280px;
+  margin: 0 auto;
+  position: relative;
+}
+.formset__container .sidebar .form__steps .dotted-line {
+  position: absolute;
+  border-left: 1px solid #4BD1A0;
+  border-left-style: dotted;
+  height: 80%;
+  top: 16px;
+  left: 12px;
+  z-index: -1;
+}
+.formset__container .sidebar .form__steps .form__step {
+  display: flex;
+}
+.formset__container .sidebar .form__steps .form__step .indicator {
+  margin-right: 15px;
+}
+.formset__container .sidebar .form__steps .form__step .indicator .indicator__icon--checked {
+  background-image: url("../img/checked-icon.png");
+  width: 26px;
+  height: 26px;
+}
+.formset__container .sidebar .form__steps .form__step .indicator .indicator__icon--unchecked {
+  background-image: url("../img/unchecked-icon.png");
+  width: 26px;
+  height: 26px;
+}
+.formset__container .sidebar .form__steps .form__step .form__step--description {
+  margin-bottom: 20px;
+}
+.formset__container .sidebar .form__steps .form__step .form__step--description span {
+  display: inline-block;
+}
+.formset__container .sidebar .form__steps .form__step .form__step--description span:first-of-type {
+  font-family: "Open Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #30404F;
+  margin: 4px 0;
+}
+.formset__container .sidebar .form__steps .form__step .form__step--description span:nth-of-type(2) {
+  font-family: "Open Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  color: #989898;
+}
+.formset__container .sidebar .form__steps .form__step .form__step--description .no-of-packages {
+  margin-top: 10px;
+}
+.formset__container .sidebar .form__steps .form__step .form__step--description .no-of-packages .small-indicator-icon--checked {
+  display: inline-block;
+  vertical-align: middle;
+  width: 12px;
+  height: 12px;
+  margin-right: 10px;
+  background-image: url("../img/checked-icon-small.png");
+}
+.formset__container .sidebar .form__steps .form__step .form__step--description .no-of-packages .small-indicator-icon--unchecked {
+  display: inline-block;
+  vertical-align: middle;
+  width: 12px;
+  height: 12px;
+  margin-right: 10px;
+  background-image: url("../img/unchecked-icon-small.png");
+}
+.formset__container .sidebar .form__steps .form__step .form__step--description .no-of-packages span {
+  font-family: "Open Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  color: #989898;
+}
+.formset__container .contents {
+  width: 60%;
+  padding: 70px;
+  background-color: white;
+  border-bottom-left-radius: 75px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents {
+    background-color: inherit;
+    box-shadow: none;
+    width: 100%;
+    padding: 0 25px 25px 25px;
+  }
+}
+.formset__container .contents .logo--mobile {
+  width: 120px;
+  margin: 0 auto 40px auto;
+  display: none;
+}
+.formset__container .contents .logo--mobile a {
+  display: inline-block;
+}
+.formset__container .contents .logo--mobile a img {
+  width: 100%;
+  vertical-align: bottom;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .logo--mobile {
+    display: block;
+  }
+}
+.formset__container .contents .progress-circle {
+  display: none;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  top: 50px;
+  right: 20px;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .progress-circle {
+    display: block;
+  }
+}
+.formset__container .contents .heading, .formset__container .contents .pickup-method-heading {
+  margin-bottom: 30px;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .heading, .formset__container .contents .pickup-method-heading {
+    display: none;
+  }
+}
+.formset__container .contents .heading h1, .formset__container .contents .pickup-method-heading h1 {
+  font-family: "Open Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #258C91;
+  margin-bottom: 5px;
+}
+.formset__container .contents .heading span, .formset__container .contents .pickup-method-heading span {
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #9B9B9B;
+}
+.formset__container .contents .heading--mobile {
+  display: none;
+  text-align: center;
+  margin: 0 0 20px 0;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .heading--mobile {
+    display: block;
+  }
+}
+.formset__container .contents .heading--mobile h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: #30404F;
+}
+.formset__container .contents .heading--mobile span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 10px;
+  color: #258C91;
+}
+.formset__container .contents .field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field {
+    border-radius: 10px;
+    background-color: white;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+}
+.formset__container .contents .field .input-inline {
+  margin: 0 0 15px 0;
+  display: flex;
+  flex-direction: row;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .input-inline {
+    margin: 0;
+    flex-direction: column;
+  }
+}
+.formset__container .contents .field .input-inline > .input {
+  margin: 0 15px 0 0;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .input-inline > .input {
+    margin: 0 0 10px 0;
+  }
+}
+.formset__container .contents .field .input-block {
+  width: 100%;
+  margin: 0 0 15px 0;
+  display: flex;
+  flex-direction: column;
+}
+.formset__container .contents .field .input-block > .input {
+  width: 100%;
+}
+.formset__container .contents .field .label span {
+  display: block;
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #626374;
+  margin-bottom: 10px;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .label span {
+    color: #4BD1A0;
+  }
+}
+.formset__container .contents .field .label span em {
+  font-size: 10px;
+  font-weight: 400;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .label span em {
+    color: #626374;
+  }
+}
+.formset__container .contents .field .input {
+  width: 30%;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .input {
+    width: 100%;
+    margin: 0 0 15px 0;
+  }
+}
+.formset__container .contents .field .input.has-error input[type=text],
+.formset__container .contents .field .input.has-error textarea {
+  border: 1px solid #b00020;
+}
+.formset__container .contents .field .input.has-error > .validation__message {
+  display: block;
+}
+.formset__container .contents .field .input input[type=text] {
+  width: 100%;
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 15px 25px;
+  border-radius: 10px;
+  border: none;
+  background-color: #F7F7F9;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .input input[type=text] {
+    width: 100%;
+    background-color: #F7F7F9;
+    border: none;
+  }
+}
+.formset__container .contents .field .input input[type=text]::placeholder {
+  color: #BFBFBF;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .input input[type=text]::placeholder {
+    color: #858699;
+  }
+}
+.formset__container .contents .field .input input[type=text]:focus {
+  outline: none;
+}
+.formset__container .contents .field .input textarea {
+  width: 100%;
+  padding: 5px 5px 5px 0;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .input textarea {
+    padding: 15px 25px;
+    border-radius: 10px;
+    border: none;
+    background-color: #F7F7F9;
+  }
+}
+.formset__container .contents .field .input textarea:focus {
+  outline: none;
+}
+.formset__container .contents .field .input .validation__message {
+  display: none;
+  font-family: "Open Sans", sans-serif;
+  font-size: small;
+}
+.formset__container .contents .field .input .validation__message small {
+  display: block;
+  margin: 2px 0 0 5px;
+  color: #b00020;
+}
+.formset__container .contents input[type=submit] {
+  padding: 15px 30px;
+  margin-right: 15px;
+  border: none;
+  background-color: #3447F7;
+  color: white;
+  border-radius: 5px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents input[type=submit] {
+    width: 100%;
+  }
+}
+.formset__container .contents a.next,
+.formset__container .contents a.back {
+  padding: 15px 30px;
+  margin-right: 15px;
+  border: none;
+  background-color: #3447F7;
+  color: white;
+  border-radius: 5px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents a.next,
+.formset__container .contents a.back {
+    width: 100%;
+    display: block;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+}
+.formset__container .contents .calendar-placeholder {
+  margin: 0 0 70px 0;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .calendar-placeholder {
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    padding: 25px 0 0 0;
+  }
+}
+.formset__container .contents .calendar-placeholder .calendar {
+  width: 283px;
+  height: 277px;
+  background-image: url("../img/calendar-design.png");
+  background-size: 100%;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .calendar-placeholder .calendar {
+    margin: 0 0 32px 0;
+  }
+}
+.formset__container .contents .calendar-placeholder > span {
+  display: none;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #4BD1A0;
+  margin: 0 0 34px 0;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .calendar-placeholder > span {
+    display: block;
+  }
+}
+.formset__container .contents .selection {
+  margin-bottom: 150px;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .selection {
+    border-radius: 10px;
+    background-color: white;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+}
+.formset__container .contents .selection .select {
+  margin: 0 0 20px 0;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .selection .select {
+    margin: 0 0 10px 0;
+  }
+}
+.formset__container .contents .selection .select input[type=radio] {
+  vertical-align: middle;
+  margin-right: 10px;
+  cursor: pointer;
+  visibility: hidden;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .selection .select input[type=radio] {
+    display: none;
+  }
+  .formset__container .contents .selection .select input[type=radio]:checked + label {
+    background-color: #49CAB3;
+    color: white;
+  }
+}
+.formset__container .contents .selection .select input[type=radio]:after {
+  content: "";
+  width: 15px;
+  height: 15px;
+  border-radius: 15px;
+  border: 2px solid #626374;
+  top: -2px;
+  left: -1px;
+  position: relative;
+  background-color: white;
+  display: inline-block;
+  visibility: visible;
+}
+.formset__container .contents .selection .select input[type=radio]:checked:after {
+  content: "";
+  width: 15px;
+  height: 15px;
+  border-radius: 15px;
+  top: -2px;
+  left: -1px;
+  position: relative;
+  background-color: #49CAB3;
+  display: inline-block;
+  border: 2px solid #49CAB3;
+}
+.formset__container .contents .selection .select label {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #626374;
+  cursor: pointer;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .selection .select label {
+    text-align: center;
+    display: block;
+    background-color: #F7F7F9;
+    border-radius: 5px;
+    padding: 15px 0;
+    color: #858699;
+  }
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .selection .select label span {
+    display: none;
+  }
+}
+.formset__container .contents .return-label span {
+  display: block;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #626374;
+  margin-bottom: 10px;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .return-label span {
+    display: none;
+  }
+}
+.formset__container .contents .return-label .return-label-selection {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-column-gap: 15px;
+  margin-bottom: 60px;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .return-label .return-label-selection {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+  }
+}
+.formset__container .contents .return-label .return-label-selection input[type=radio] {
+  display: none;
+}
+.formset__container .contents .return-label .return-label-selection input[type=radio]:checked + label {
+  background-color: #4BD1A0;
+}
+.formset__container .contents .return-label .return-label-selection input[type=radio]:checked + label .label-info span {
+  color: white;
+}
+.formset__container .contents .return-label .return-label-selection label {
+  display: flex;
+  border: 1px solid #E1E1E1;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 7px rgba(0, 0, 0, 0.11);
+  cursor: pointer;
+  transition: all ease-in-out 0.1s;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .return-label .return-label-selection label {
+    margin: 0 0 15px 0;
+  }
+}
+.formset__container .contents .return-label .return-label-selection label:hover {
+  background-color: #4BD1A0;
+}
+.formset__container .contents .return-label .return-label-selection label .label-image {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+.formset__container .contents .return-label .return-label-selection label .label-image img {
+  width: 100%;
+  vertical-align: bottom;
+}
+.formset__container .contents .return-label .return-label-selection label .label-info span {
+  display: block;
+}
+.formset__container .contents .return-label .return-label-selection label .label-info span:first-of-type {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  color: #30404F;
+  margin-bottom: 12px;
+}
+.formset__container .contents .return-label .return-label-selection label .label-info span:nth-of-type(2) {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+  color: #626374;
+}
+.formset__container .contents .return-label-question {
+  margin-bottom: 30px;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .return-label-question {
+    display: inline-block;
+    width: 100%;
+    border-radius: 10px;
+    background-color: white;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+}
+.formset__container .contents .return-label-question span {
+  display: inline-block;
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #626374;
+  margin-bottom: 10px;
+}
+.formset__container .contents .return-label-question span u {
+  color: #49CAB3;
+}
+.formset__container .contents .return-label-question div {
+  display: flex;
+  align-items: center;
+  margin: 0 0 10px 0;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .return-label-question div {
+    display: flex;
+    background: #EBEBEB;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding: 3px;
+    width: 50%;
+    float: left;
+  }
+  .formset__container .contents .return-label-question div:last-of-type {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+}
+.formset__container .contents .return-label-question div label {
+  display: block;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #626374;
+  padding: 5px 0 0 0;
+}
+.formset__container .contents .return-label-question div label:hover {
+  cursor: pointer;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .return-label-question div label {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    border-radius: 10px;
+    padding: 10px 0;
+  }
+}
+.formset__container .contents .return-label-question div input[type=radio] {
+  vertical-align: middle;
+  margin-right: 10px;
+  cursor: pointer;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .return-label-question div input[type=radio] {
+    display: none;
+  }
+  .formset__container .contents .return-label-question div input[type=radio]:checked + label {
+    background: white;
+  }
+}
+.formset__container .contents .return-label-question div input[type=radio]:checked + label {
+  color: #49CAB3;
+}
+.formset__container .contents .return-label-question div input[type=radio]:after {
+  content: "";
+  width: 15px;
+  height: 15px;
+  border-radius: 15px;
+  border: 2px solid #626374;
+  top: -2px;
+  left: -1px;
+  position: relative;
+  background-color: white;
+  display: inline-block;
+  visibility: visible;
+}
+.formset__container .contents .return-label-question div input[type=radio]:checked:after {
+  content: "";
+  width: 15px;
+  height: 15px;
+  border-radius: 15px;
+  top: -2px;
+  left: -1px;
+  position: relative;
+  background-color: #49CAB3;
+  display: inline-block;
+  border: 2px solid #49CAB3;
+}
+.formset__container .contents .question input[type=file] {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .label {
+    max-width: 250px;
+  }
+}
+.formset__container .contents .field .label span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #30404F;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .label span {
+    font-size: 14px;
+  }
+}
+.formset__container .contents .field .label span u {
+  color: #49CAB3;
+}
+.formset__container .contents .field .label span em {
+  color: #BFBFBF;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .field .label span em {
+    display: block;
+    font-size: 12px;
+    margin: 6px 0 0 0;
+  }
+}
+.formset__container .contents .pickup-method-heading {
+  margin: 0 0 56px 0;
+}
+.formset__container .contents .heading--mobile {
+  margin: 0 0 54px 0;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .pickup-method-container {
+    border-radius: 10px;
+    background-color: inherit;
+    padding: 0;
+    box-shadow: none;
+  }
+}
+.formset__container .contents .pickup-method-container .select-pickup-method {
+  margin-bottom: 160px;
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method {
+  margin-bottom: 15px;
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method input[type=radio] {
+  display: none;
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method input[type=radio]:checked + label {
+  background-color: #4BD1A0;
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method input[type=radio]:checked + label .description span {
+  color: white;
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method label {
+  width: 370px;
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+  box-shadow: 0 4px 7px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  border: 1px solid #F3F3F3;
+  transition: all ease-in-out 0.1s;
+}
+@media screen and (max-width: 425px) {
+  .formset__container .contents .pickup-method-container .select-pickup-method .pickup-method label {
+    width: 100%;
+  }
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method label:hover {
+  cursor: pointer;
+  background-color: #4BD1A0;
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method label .icon {
+  margin-right: 20px;
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method label .description span {
+  display: inline-block;
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method label .description span:first-of-type {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  color: #30404F;
+}
+.formset__container .contents .pickup-method-container .select-pickup-method .pickup-method label .description span:nth-of-type(2) {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+  color: #626374;
+}

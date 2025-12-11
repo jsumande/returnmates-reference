@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Returnmates - Forms
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600&family=Raleway:wght@500;700&display=swap" rel="stylesheet")
+    link(rel="stylesheet", href="../css/formset.css")
+
+  body.form-set
+  
+    .formset__container
+      //- logo
+      //- steps indicator
+      //- copyright & terms, policy nav
+      .sidebar
+        .logo
+          a(href="#"): img(src="../img/logo.png", alt="")
+
+        .form__steps
+          .dotted-line
+          .form__step
+            .indicator
+              .indicator__icon--checked
+            .form__step--description
+              span Personal Information
+              span We'll save this info so you <br/>can skip it next time
+
+          .form__step
+            .indicator
+              .indicator__icon--checked
+            .form__step--description
+              span Schedule Your Pickup
+              span Choose a pick up day that <br/>works for you
+
+          .form__step
+            .indicator
+              .indicator__icon--checked
+            .form__step--description
+              span Package Information
+              span Tell us a little about your package(s) to <br/>ensure it gets to the correct destination
+              
+              .no-of-packages
+                .small-indicator-icon--checked
+                span Package 1
+
+              //- .no-of-packages
+              //-   .small-indicator-icon--unchecked
+              //-   span Package 2
+
+              //- .no-of-packages
+              //-   .small-indicator-icon--unchecked
+              //-   span Package 3
+
+              //- .no-of-packages
+              //-   .small-indicator-icon--unchecked
+              //-   span Package 4
+
+              //- .no-of-packages
+              //-   .small-indicator-icon--unchecked
+              //-   span Package 5
+
+          .form__step
+            .indicator
+              .indicator__icon--unchecked
+            .form__step--description
+              span Pickup Method
+              span Choose between a contactless <br/>option or a direct handoff
+
+      .contents
+        .logo--mobile
+          a(href="#"): img(src="../img/logo.png", alt="")
+          
+        .progress-circle
+          img(src="../img/progress-circle-5-of-6.png", alt="")
+
+        .heading
+          h1 Package 1
+          //- span Reminder: We print your label, provide a box (if necessary) and package your item
+
+        .heading--mobile
+          h1 Package 1
+          span Please select the type of your return label
+
+        form(action="")
+          .return-label
+            span Please select the type of your return label
+            .return-label-selection
+              input(id="physical-label", type="radio", name="return_label", value="1")
+              label(for="physical-label")
+                .label-image: img(src="../img/physical-label.png", alt="")
+                .label-info
+                  span Physical Label
+                  span Your box came with a physical return label
+
+              input(id="digital-label", type="radio", name="return_label", value="2")
+              label(for="digital-label")
+                .label-image: img(src="../img/digital-label.png", alt="")
+                .label-info
+                  span Digital Label
+                  span You downloaded a digital label from the retailer
+
+              input(id="amazon-qr-code", type="radio", name="return_label", value="3")
+              label(for="amazon-qr-code")
+                .label-image: img(src="../img/amazon-qr-code.png", alt="")
+                .label-info
+                  span Amazon QR Code
+                  span You chose UPS store drop off & have QR code
+
+          .return-label-question
+            span Do you need a box for <u>Package 1</u>?
+            div
+              input(type="radio" name="box-needed" id="yes" value="1" checked) 
+              label(for="yes") Yes
+            div
+              input(type="radio" name="box-needed" id="no" value="2") 
+              label(for="no") No
+
+          //- show this field if the selected return label is 'Amazon QR Code'
+          //- .question
+          //-   span Upload your Amazon QR code here
+          //-   input(type="file", name="qr-code")
+
+          .field
+            .label: span Briefly describe the item you’re returning in <u>package 1</u>: <em>Be specific (i.e. blue shirt, iPhone, blender).</em>
+            .input-block
+              .input
+                input(type="text", placeholder="")
+
+          //- use this when you're going to use the form
+          //- input(type="submit", value="Back")
+          //- input(type="submit", value="Next")
+
+          //- temporary buttons
+          .formset-buttons
+            a(href="./schedule-your-pickup.html").back Back
+            a(href="./pickup-method.html").next Next

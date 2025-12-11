@@ -1,0 +1,1113 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.is-hidden {
+  display: none;
+}
+
+/* BUTTONS */
+a.button {
+  display: inline-block;
+  margin: 0 40px 0 0 !important;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+}
+a.button:last-of-type {
+  margin: 0;
+}
+a.button.button-blue {
+  border: 2px solid #3447F7;
+  background-color: #3447F7;
+}
+a.button.button-outline {
+  background: none;
+  border: 2px solid white;
+}
+a.button.button-has-icon {
+  display: flex;
+}
+a.button.button-has-icon img {
+  width: 10px;
+  margin: 0 0 0 5px;
+}
+a.button.button-outline--blue {
+  border: 2px solid #3447F7;
+  color: #3447F7;
+}
+
+.dropdown {
+  position: relative;
+}
+.dropdown .dropdown__content {
+  width: 200px;
+  position: absolute;
+  background-color: white;
+  border-radius: 4px;
+  top: 55px;
+  left: -75px;
+}
+.dropdown .dropdown__content > img {
+  width: 20px;
+  position: absolute;
+  top: -20px;
+  right: 20px;
+}
+.dropdown .dropdown__content .dropdown__content__row {
+  padding: 15px;
+  border-bottom: 1px solid #DDDDDD;
+}
+.dropdown .dropdown__content .dropdown__content__row:first-of-type {
+  display: flex;
+  align-items: center;
+}
+.dropdown .dropdown__content .dropdown__content__row:first-of-type img {
+  margin: 0 15px 0 0;
+}
+.dropdown .dropdown__content .dropdown__content__row:first-of-type .user__info span {
+  display: block;
+}
+.dropdown .dropdown__content .dropdown__content__row:first-of-type .user__info span.user-fullname {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: black;
+}
+.dropdown .dropdown__content .dropdown__content__row:first-of-type .user__info span.user-email {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 8px;
+  color: #626262;
+}
+.dropdown .dropdown__content .dropdown__content__row:nth-of-type(2) {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 8px;
+  display: flex;
+  flex-direction: column;
+}
+.dropdown .dropdown__content .dropdown__content__row:nth-of-type(2) span {
+  font-weight: 700;
+  color: #626262;
+  margin: 0 0 10px 0;
+}
+.dropdown .dropdown__content .dropdown__content__row:nth-of-type(2) span b {
+  color: #4BD1A0;
+}
+.dropdown .dropdown__content .dropdown__content__row:nth-of-type(2) a {
+  margin: 0 0 10px 0;
+  display: inline;
+  text-decoration: none;
+  color: #626262;
+}
+.dropdown .dropdown__content .dropdown__content__row:nth-of-type(2) a:last-of-type {
+  margin: 0;
+}
+.dropdown .dropdown__content .dropdown__content__row:last-of-type {
+  border: none;
+}
+.dropdown .dropdown__content .dropdown__content__row:last-of-type a {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 8px;
+  color: #626262;
+  text-decoration: none;
+}
+
+.navbar {
+  width: 1200px;
+  position: absolute;
+  margin: 0 auto;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+}
+@media screen and (max-width: 1201px) {
+  .navbar {
+    width: 90%;
+  }
+}
+@media screen and (max-width: 425px) {
+  .navbar {
+    width: 100%;
+  }
+}
+.navbar .navbar__content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.navbar .navbar__content a.hamburger-button {
+  display: none;
+}
+@media screen and (max-width: 425px) {
+  .navbar .navbar__content a.hamburger-button {
+    display: inline-block;
+    position: absolute;
+    left: 30px;
+  }
+}
+.navbar .navbar__content .logo {
+  width: 215px;
+}
+@media screen and (max-width: 425px) {
+  .navbar .navbar__content .logo {
+    width: 120px;
+    margin: 0 auto;
+  }
+}
+.navbar .navbar__content .logo a img {
+  width: 100%;
+  vertical-align: bottom;
+}
+.navbar .navbar__content .navigation {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.navbar .navbar__content .navigation.invisible {
+  visibility: hidden;
+}
+@media screen and (max-width: 425px) {
+  .navbar .navbar__content .navigation {
+    display: none;
+  }
+}
+.navbar .navbar__content .navigation ul {
+  list-style: none;
+}
+.navbar .navbar__content .navigation ul li {
+  display: inline;
+  margin-right: 40px;
+}
+.navbar .navbar__content .navigation ul li a {
+  display: inline-block;
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  color: white;
+}
+.navbar .navbar__content .navigation ul li a.bg-light {
+  color: #727080;
+}
+
+.footer {
+  background-color: #30404F;
+}
+.footer .footer__content {
+  text-align: center;
+  color: white;
+  padding: 80px 0 0 0;
+}
+.footer .footer__content > span:first-of-type {
+  display: block;
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+}
+.footer .footer__content > span:nth-of-type(2) {
+  display: block;
+  font-family: "Poppins", sans-serif;
+  font-size: 25px;
+  font-weight: 500;
+  margin: 0 0 45px 0;
+}
+.footer .footer__content ul {
+  margin: 0 0 85px 0;
+}
+.footer .footer__content ul li {
+  margin: 0 0 20px 0;
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+}
+@media screen and (max-width: 425px) {
+  .footer .footer__content ul li {
+    color: #ACACAC;
+  }
+}
+.footer .footer__content ul li img {
+  vertical-align: middle;
+  margin: 0 15px 0 0;
+}
+@media screen and (max-width: 425px) {
+  .footer .footer__content ul li img {
+    display: none;
+  }
+}
+.footer .footer__content .footer__nav {
+  width: 480px;
+  margin: 0 auto 30px auto;
+}
+@media screen and (max-width: 425px) {
+  .footer .footer__content .footer__nav {
+    width: 100%;
+    padding: 0 30px;
+  }
+}
+.footer .footer__content .footer__nav nav {
+  display: flex;
+  justify-content: space-between;
+}
+.footer .footer__content .footer__nav nav a {
+  font-family: "Raleway", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+  text-decoration: none;
+  color: #4BD1A0;
+}
+.footer .footer__copy {
+  width: 1200px;
+  margin: 0 auto;
+  padding: 10px 0;
+  border-top: 1px solid white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+}
+@media screen and (max-width: 1200px) {
+  .footer .footer__copy {
+    width: 100%;
+    padding: 10px 30px;
+  }
+}
+@media screen and (max-width: 425px) {
+  .footer .footer__copy {
+    flex-direction: column;
+    padding: 16px;
+  }
+}
+@media screen and (max-width: 425px) {
+  .footer .footer__copy span {
+    margin-bottom: 10px;
+    color: #939393;
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+  }
+}
+.footer .footer__copy span span {
+  color: #4BD1A0;
+  font-family: "Poppins", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+}
+.footer .footer__copy .social-icons a {
+  display: inline-block;
+  text-decoration: none;
+  width: 28px;
+  margin: 0 0 0 20px;
+}
+@media screen and (max-width: 425px) {
+  .footer .footer__copy .social-icons a {
+    width: 18px;
+    margin: 0 5px 0 0;
+  }
+}
+.footer .footer__copy .social-icons a img {
+  width: 100%;
+  opacity: 0.6;
+}
+
+header .page__header {
+  width: 100%;
+  height: 420px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../img/about-us-bg.jpg");
+  background-size: cover;
+  background-position: center 27%;
+  background-repeat: no-repeat;
+  position: relative;
+  margin: 0 0 60px 0;
+  object-fit: cover;
+}
+@media screen and (max-width: 1600px) {
+  header .page__header {
+    height: 520px;
+  }
+}
+@media screen and (max-width: 425px) {
+  header .page__header {
+    height: 270px;
+    margin: 0;
+    background-size: cover;
+    background-position: center center;
+  }
+}
+header .page__header .page__header--text {
+  position: relative;
+  z-index: 997;
+}
+header .page__header .page__header--text h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 100px;
+  color: white;
+}
+@media screen and (max-width: 425px) {
+  header .page__header .page__header--text h1 {
+    font-size: 40px;
+  }
+}
+header .page__header .page__header--text h1 b {
+  font-weight: 700;
+  color: #4BD1A0;
+}
+header .page__header .bg-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(37, 106, 145, 0.85);
+}
+
+section .section__about {
+  display: flex;
+  margin: 0 0 140px 0;
+}
+@media screen and (max-width: 425px) {
+  section .section__about {
+    flex-direction: column-reverse;
+    margin: 0 0 50px 0;
+  }
+}
+section .section__about .section__about--image {
+  width: 45%;
+}
+@media screen and (max-width: 425px) {
+  section .section__about .section__about--image {
+    width: 100%;
+  }
+}
+section .section__about .section__about--content {
+  width: 55%;
+}
+@media screen and (max-width: 425px) {
+  section .section__about .section__about--content {
+    width: 100%;
+  }
+}
+section .section__about .section__about--video {
+  width: 45%;
+  margin: 0 60px 0 0;
+  background-color: #4BD1A0;
+}
+@media screen and (max-width: 425px) {
+  section .section__about .section__about--video {
+    width: 100%;
+    height: 368px;
+    margin: 0;
+  }
+}
+section .section__about .section__about--video img {
+  width: 100%;
+  vertical-align: bottom;
+}
+section .section__about .section__about--content {
+  padding: 10px 100px 0 0;
+}
+@media screen and (max-width: 425px) {
+  section .section__about .section__about--content {
+    padding: 50px;
+  }
+}
+section .section__about .section__about--content span {
+  display: inline-block;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #4BD1A0;
+  margin: 0 0 15px 0;
+}
+@media screen and (max-width: 425px) {
+  section .section__about .section__about--content span {
+    display: none;
+  }
+}
+section .section__about .section__about--content h2, section .section__about .section__about--content h2 span {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 25px;
+  color: #2B2C43;
+  margin: 0 0 20px 0;
+  line-height: 120%;
+}
+@media screen and (max-width: 425px) {
+  section .section__about .section__about--content h2, section .section__about .section__about--content h2 span {
+    font-size: 30px;
+  }
+}
+section .section__about .section__about--content h2 span {
+  display: inline;
+}
+@media screen and (max-width: 425px) {
+  section .section__about .section__about--content h2 span {
+    display: block;
+    margin: 0;
+    color: #4BD1A0;
+  }
+}
+@media screen and (max-width: 425px) {
+  section .section__about .section__about--content h2 br {
+    display: none;
+  }
+}
+section .section__about .section__about--content p {
+  margin: 0 0 20px 0;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #626374;
+}
+section .section__about .section__about--content p.highlighted {
+  font-weight: 700;
+  font-size: 15px;
+  color: #4BD1A0;
+}
+section .section__about .section__about--content a {
+  display: inline-block;
+  background-color: #3447F7;
+  color: white;
+  border-radius: 10px;
+  padding: 15px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  text-decoration: none;
+}
+@media screen and (max-width: 425px) {
+  section .section__about .section__about--content a {
+    display: block;
+    text-align: center;
+    padding: 20px;
+  }
+}
+section .section__about .section__about--content a img {
+  margin: 0 0 0 10px;
+}
+
+section .section__founders {
+  width: 770px;
+  margin: 0 auto 50px auto;
+}
+@media screen and (max-width: 425px) {
+  section .section__founders {
+    width: 100%;
+  }
+}
+section .section__founders .section__founders--heading {
+  text-align: center;
+  margin: 0 0 50px 0;
+}
+section .section__founders .section__founders--heading h2, section .section__founders .section__founders--heading .section__about .section__about--content h2 span, section .section__about .section__about--content h2 .section__founders .section__founders--heading span {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 35px;
+  color: #2B2C43;
+  margin: 0 0 15px 0;
+}
+section .section__founders .section__founders--heading span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #727080;
+}
+section .section__founders .section__founders--content {
+  display: flex;
+}
+@media screen and (max-width: 425px) {
+  section .section__founders .section__founders--content {
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 425px) {
+  section .section__founders .section__founders--content div {
+    padding: 0 50px;
+  }
+}
+section .section__founders .section__founders--content div:first-of-type {
+  text-align: right;
+  margin: 0 30px 0 0;
+}
+@media screen and (max-width: 425px) {
+  section .section__founders .section__founders--content div:first-of-type {
+    text-align: center;
+    margin: 0;
+  }
+}
+section .section__founders .section__founders--content div:last-of-type {
+  margin: 0 0 0 30px;
+}
+@media screen and (max-width: 425px) {
+  section .section__founders .section__founders--content div:last-of-type {
+    text-align: center;
+    margin: 0;
+  }
+}
+section .section__founders .section__founders--content div:last-of-type > div {
+  float: left;
+}
+@media screen and (max-width: 425px) {
+  section .section__founders .section__founders--content div:last-of-type > div {
+    float: none;
+  }
+}
+section .section__founders .section__founders--content div img {
+  margin: 0 0 15px 0;
+}
+section .section__founders .section__founders--content div span {
+  display: block;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 25px;
+  color: #4BD1A0;
+  line-height: 25px;
+  margin: 0 0 20px 0;
+}
+section .section__founders .section__founders--content div p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #626374;
+  line-height: 185%;
+}
+section .section__founders .section__founders--content div .social-media {
+  margin: 60px 0 0 0;
+}
+@media screen and (max-width: 425px) {
+  section .section__founders .section__founders--content div .social-media {
+    margin: 20px;
+  }
+}
+section .section__founders .section__founders--content div .social-media a {
+  width: 30px;
+  display: inline-block;
+  margin: 0 15px 0 0;
+}
+section .section__founders .section__founders--content div .social-media a img {
+  width: 100%;
+  vertical-align: bottom;
+}
+
+section .section__subscription {
+  margin: 150px 0 0 0;
+  background-image: url("../img/pricing-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription {
+    background-image: none;
+  }
+}
+section .section__subscription .heading {
+  text-align: center;
+  margin: 0 0 30px 0;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .heading {
+    margin: 0 0 45px 0;
+  }
+}
+section .section__subscription .heading h1 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 25px;
+  color: #2B2C43;
+  margin: 0 0 15px 0;
+}
+section .section__subscription .heading h1 br {
+  display: none;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .heading h1 br {
+    display: block;
+  }
+}
+section .section__subscription .heading span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  color: #626374;
+}
+section .section__subscription .switch__container {
+  width: 425px;
+  margin: 0 auto;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .switch__container {
+    width: 100%;
+    padding: 0 15px;
+  }
+}
+section .section__subscription .switch__container .switch {
+  width: auto;
+  margin: 0 auto 20px auto;
+  display: inline-block;
+  background-color: #EDEDED;
+  border-radius: 100px;
+  padding: 3px;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .switch__container .switch {
+    width: 100%;
+    margin: 0 auto 20px auto;
+  }
+}
+section .section__subscription .switch__container .switch input[type=radio] {
+  display: none;
+}
+section .section__subscription .switch__container .switch input[type=radio]:checked + label {
+  background-color: white;
+  border-radius: 100px;
+}
+section .section__subscription .switch__container .switch input[type=radio]:checked + label > span:last-of-type {
+  color: #F5962A;
+}
+section .section__subscription .switch__container .switch label {
+  display: inline-block;
+  cursor: pointer;
+  text-align: center;
+  padding: 5px 40px;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .switch__container .switch label {
+    padding: 3px 33px;
+  }
+}
+section .section__subscription .switch__container .switch label span {
+  display: block;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #258C91;
+}
+section .section__subscription .switch__container .switch label span:last-of-type {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+}
+section .section__subscription .subscription__banner {
+  display: flex;
+  width: 512px;
+  margin: 0 auto;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid #EBEDEE;
+  border-radius: 20px;
+  box-shadow: 0 10px 19px rgba(0, 0, 0, 0.05);
+  background-color: white;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .subscription__banner {
+    width: 380px;
+    flex-direction: column-reverse;
+    border: 1px solid #EBEDEE;
+    margin: 0 auto;
+  }
+}
+section .section__subscription .subscription__banner .checklist {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .subscription__banner .checklist {
+    justify-content: left;
+    margin: 0 0 0 40px;
+  }
+}
+section .section__subscription .subscription__banner .checklist ul {
+  list-style-type: none;
+}
+section .section__subscription .subscription__banner .checklist ul li {
+  margin: 0 0 25px 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #BFBFBF;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .subscription__banner .checklist ul li {
+    margin: 0 0 10px 0;
+  }
+}
+section .section__subscription .subscription__banner .checklist ul li img {
+  margin-right: 15px;
+}
+section .section__subscription .subscription__banner .banner {
+  width: 277px;
+  height: 294px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  background-color: #2BA3A0;
+  background-image: url("../img/subscription-banner.png");
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .subscription__banner .banner {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    border-top-left-radius: 20px;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    background-image: none;
+  }
+}
+section .section__subscription .subscription__banner .banner .subscription-price span {
+  vertical-align: middle;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .subscription__banner .banner .subscription-price span {
+    display: block;
+  }
+}
+section .section__subscription .subscription__banner .banner .subscription-price span:first-of-type {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 40px;
+  color: white;
+  margin-right: 5px;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .subscription__banner .banner .subscription-price span:first-of-type {
+    margin: 0;
+  }
+}
+section .section__subscription .subscription__banner .banner .subscription-price span:last-of-type {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: #FFBC70;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .subscription__banner .banner .subscription-price span:last-of-type {
+    text-align: right;
+    color: white;
+  }
+}
+section .section__subscription .subscription__banner .banner .subscription-type {
+  margin-bottom: 30px;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .subscription__banner .banner .subscription-type {
+    align-self: flex-start;
+    margin: 0;
+  }
+}
+section .section__subscription .subscription__banner .banner .subscription-type span {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 17px;
+  color: white;
+}
+section .section__subscription .subscription__banner .banner a.select-plan {
+  padding: 10px 30px;
+  border-radius: 100px;
+  background-color: #3447F7;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: white;
+  text-decoration: none;
+}
+@media screen and (max-width: 425px) {
+  section .section__subscription .subscription__banner .banner a.select-plan {
+    display: none;
+  }
+}
+
+a.cta {
+  display: none;
+  padding: 20px;
+  text-decoration: none;
+  text-align: center;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: white;
+  border-radius: 5px;
+  background-color: #3447F7;
+  margin: 50px 15px 0 15px;
+}
+@media screen and (max-width: 425px) {
+  a.cta {
+    display: block;
+  }
+}
+
+section .section__info {
+  width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+@media screen and (max-width: 425px) {
+  section .section__info {
+    width: 100%;
+    flex-direction: column-reverse;
+    justify-content: normal;
+  }
+}
+section .section__info .content {
+  display: flex;
+  align-items: center;
+  margin: 0 0 0 100px;
+}
+@media screen and (max-width: 425px) {
+  section .section__info .content {
+    margin: 50px 0;
+    justify-content: center;
+  }
+}
+section .section__info .content > div span {
+  display: inline-block;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #4BD1A0;
+  margin: 0 0 15px 0;
+}
+section .section__info .content > div h2, section .section__info .content > div .section__about .section__about--content h2 span, section .section__about .section__about--content h2 .section__info .content > div span {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  color: #2B2C43;
+  margin: 0 0 30px 0;
+}
+section .section__info .content > div p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  color: #626374;
+  margin: 0 0 40px 0;
+}
+section .section__info .content > div a {
+  display: inline-block;
+  background-color: #3447F7;
+  border-radius: 3px;
+  padding: 15px 60px;
+  color: white;
+  text-decoration: none;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+}
+@media screen and (max-width: 425px) {
+  section .section__info .image {
+    width: 100%;
+    padding: 20px;
+  }
+}
+@media screen and (max-width: 425px) {
+  section .section__info .image img {
+    width: 100%;
+  }
+}
+
+section .section {
+  width: 1100px;
+  margin: 0 auto;
+  padding: 150px 0;
+}
+@media screen and (max-width: 1024px) {
+  section .section {
+    width: 100%;
+    padding: 150px 100px;
+  }
+}
+@media screen and (max-width: 425px) {
+  section .section {
+    padding: 125px 0;
+  }
+}
+section .section.section--columned {
+  display: flex;
+}
+@media screen and (max-width: 768px) {
+  section .section.section--columned {
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 425px) {
+  section .section .section__content {
+    padding: 30px;
+  }
+}
+section .section .section__content:first-of-type .heading {
+  display: inline-block;
+  max-width: 400px;
+  margin: 0 0 40px 0;
+}
+@media screen and (max-width: 425px) {
+  section .section .section__content:first-of-type .heading {
+    margin: 0;
+  }
+}
+section .section .section__content:first-of-type .heading h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  color: #323232;
+  line-height: 40px;
+}
+section .section .section__content:first-of-type p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #626374;
+  margin: 0 0 30px 0;
+}
+@media screen and (max-width: 425px) {
+  section .section .section__content:first-of-type p {
+    display: none;
+  }
+}
+section .section .section__content:first-of-type span {
+  display: block;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: #4BD1A0;
+  margin: 0 0 30px 0;
+}
+@media screen and (max-width: 425px) {
+  section .section .section__content:first-of-type span {
+    display: none;
+  }
+}
+section .section .section__content:first-of-type img {
+  margin: 0 0 0 -50px;
+}
+@media screen and (max-width: 425px) {
+  section .section .section__content:first-of-type img {
+    display: none;
+  }
+}
+section .section .section__content:last-of-type {
+  margin: 75px 0 0 100px;
+}
+@media screen and (max-width: 768px) {
+  section .section .section__content:last-of-type {
+    margin: 75px 0 0 0;
+  }
+}
+@media screen and (max-width: 425px) {
+  section .section .section__content:last-of-type {
+    margin: 0;
+  }
+}
+section .section .section__content:last-of-type > h2, section .section .section__about .section__about--content h2 .section__content:last-of-type > span, section .section__about .section__about--content h2 .section .section__content:last-of-type > span {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #30404F;
+  margin: 0 0 30px 0;
+}
+section .section .section__content:last-of-type > p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #626374;
+  margin: 0 0 40px 0;
+}
+section .section .section__content:last-of-type .accordion .option {
+  position: relative;
+}
+section .section .section__content:last-of-type .accordion .option .toggle {
+  display: none;
+}
+section .section .section__content:last-of-type .accordion .option .toggle:checked + .title, section .section .section__content:last-of-type .accordion .option .toggle:checked + .title + .content {
+  box-shadow: none;
+}
+section .section .section__content:last-of-type .accordion .option .toggle:checked + .title + .content {
+  padding: 30px 20px;
+  max-height: 500px;
+  border-left: 1px solid #E8E8E8;
+  border-right: 1px solid #E8E8E8;
+  border-bottom: 1px solid #E8E8E8;
+}
+section .section .section__content:last-of-type .accordion .option .toggle:checked + .title::before {
+  transform: rotate(90deg) !important;
+}
+section .section .section__content:last-of-type .accordion .option .title,
+section .section .section__content:last-of-type .accordion .option .content {
+  -webkit-backface-visibility: hidden;
+          backface-visibility: hidden;
+  transform: translateZ(0);
+  transition: all 0.2s;
+}
+section .section .section__content:last-of-type .accordion .option .title {
+  display: flex;
+  border: 1px solid #E8E8E8;
+  margin: -1px 0 0 0;
+  cursor: pointer;
+  padding: 15px 20px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #4BD1A0;
+  justify-content: space-between;
+}
+section .section .section__content:last-of-type .accordion .option .title::after, section .section .section__content:last-of-type .accordion .option .title::before {
+  content: "";
+  position: absolute;
+  right: 1.25em;
+  top: 1.25em;
+  width: 2px;
+  height: 0.75em;
+  transition: all 0.2s;
+}
+section .section .section__content:last-of-type .accordion .option .title::after {
+  transform: rotate(90deg);
+}
+section .section .section__content:last-of-type .accordion .option .title span {
+  display: inline-block;
+  min-width: 200px;
+}
+section .section .section__content:last-of-type .accordion .option .title img {
+  width: 17px;
+  height: 12px;
+  margin: 2px 0 0 0;
+}
+section .section .section__content:last-of-type .accordion .option .content {
+  max-height: 0;
+  overflow: hidden;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #626374;
+}
