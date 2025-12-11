@@ -1,0 +1,249 @@
+// NAVBAR PARENT
+.navbar
+  width: 100%
+  position: fixed
+  z-index: 998
+  background-color: rgba(225,225,225,.7)
+  // background-color: white;
+  border-bottom: 1px solid #c9c9c9
+
+  @media screen and (max-width: 768px)
+    position: static
+
+  // NAVBAR CHILD | CENTERING CONTENT
+  .navbar-container
+    width: 1200px
+    margin: 0 auto
+    padding: 14px 0
+
+    @media screen and (max-width: 768px)
+      width: auto
+
+    // LOGO
+    a#logo
+      display: inline-block
+      background: url('../site_img/logo.png') no-repeat
+      background-size: cover
+      width: 191px
+      height: 60px
+      float: left
+      margin: 0 50px 0 0
+
+      @media screen and (max-width: 768px)
+        margin: 0 0 0 15px
+
+      h1
+        display: none
+
+    a#hamburger
+      display: none
+      color: inherit
+      text-decoration: none
+      margin: 5px 20px 5px 0
+      float: right
+
+      @media screen and (max-width: 768px)
+        display: block
+
+    a#floating-menu
+      position: fixed
+      top: 0
+      right: 0
+      margin: 20px
+      display: none
+      text-decoration: none
+      background: rgba(225,225,225,.7)
+      padding: 10px 15px
+      color: #48887B
+      border-radius: 3px
+      z-index: 9999
+
+    // NAV ITEMS
+    #nav-items, nav
+      display: inline-block
+
+      @media screen and (max-width: 768px)
+        display: block
+
+    #nav-items
+      padding: 21px 0
+
+      @media screen and (max-width: 768px)
+        position: fixed
+        background: #3f796d
+        color: white
+        top: 0
+        left: 0
+        right: 0
+        bottom: 0
+        height: 100%
+        z-index: 999
+        padding: 0
+        display: none
+        text-align: left
+        overflow-y: scroll
+
+      nav
+        a.close
+          color: inherit
+          text-decoration: none
+          margin: 15px 0 50px 0
+          display: none
+          text-align: center
+
+          @media screen and (max-width: 768px)
+            display: block
+
+        ul
+          @media screen and (max-width: 768px)
+            &:first-of-type
+              li
+                &:first-of-type
+                  border-top: 1px solid #aaa
+
+          li
+            display: inline-block
+
+            @media screen and (max-width: 768px)
+              display: block
+              border-bottom: 1px solid #aaa
+
+            a
+              display: block
+              font-weight: bold
+              text-transform: uppercase
+              text-decoration: none
+              letter-spacing: 1px
+              color: inherit
+              margin: 0 20px 0 0
+              font-family: 'Roboto Condensed', sans-serif
+
+              @media screen and (max-width: 768px)
+                color: inherit
+                margin: 15px 0
+                display: inline-block
+                font-size: 1.5em
+                padding: 0 0 0 25px
+
+            & > a
+              &:hover
+                color: #48887B
+
+                @media screen and (max-width: 768px)
+                  color: inherit
+
+            &:hover
+              .dropdown-container
+                display: inherit
+
+                @media screen and (max-width: 768px)
+                  display: none
+
+            .dropdown-container
+              position: absolute
+              display: none
+              padding: 15px 0 0 0
+
+              @media screen and (max-width: 768px)
+                position: static
+                padding: 0
+                display: hidden
+                width: 100%
+                background: lightblue
+
+              .dropdown
+                background: white
+                display: inline-block
+                padding: 20px
+                box-shadow: 2px 2px 5px #ccc
+                border-radius: 3px
+
+                @media screen and (max-width: 768px)
+                  background: #48887B
+                  display: inherit
+                  padding: 0
+                  box-shadow: none
+                  border-radius: 0
+
+                &::before
+                  content: "\f0d8"
+                  font-family: 'Font Awesome Free'
+                  display: block
+                  position: relative
+                  top: -32px
+                  color: white
+                  text-shadow: 0px -1px 3px #ccc
+
+                  @media screen and (max-width: 768px)
+                    display: none
+
+                ul
+                  float: left
+
+                  &:first-of-type
+                    li
+                      &:nth-of-type(2)
+                        @media screen and (max-width: 768px)
+                          border-top: 1px solid #aaa
+
+                  &:last-of-type
+                    li
+                      &:last-of-type
+                        @media screen and (max-width: 768px)
+                          border-bottom: none
+
+                  @media screen and (max-width: 768px)
+                    float: none
+
+                  li
+                    display: block
+                    margin: 0 0 10px 0
+
+                    @media screen and (max-width: 768px)
+                      margin: 0
+
+                    a
+                      font-size: .9em
+
+                      @media screen and (max-width: 768px)
+                        font-weight: normal
+                        margin: 10px 0
+
+                  li.heading
+                    text-transform: uppercase
+                    color: gray
+                    font-size: .8em
+                    letter-spacing: 1px
+                    margin: 0 0 15px 0
+
+                    @media screen and (max-width: 768px)
+                      text-transform: uppercase
+                      color: gray
+                      font-size: .8em
+                      letter-spacing: 1px
+                      color: white
+                      margin: 0
+                      display: none
+
+                  li.rates
+                    color: #48887B
+
+                    @media screen and (max-width: 768px)
+                      color: white
+
+    ul.contact-no
+      list-style: none
+      columns: 2
+      display: inline-block
+      margin: 0 5px 0 135px
+
+      @media screen and (max-width: 768px)
+        display: none
+
+      li
+        img
+          width: 24px
+        a
+          display: inline-block
+          text-decoration: none
+          color: inherit

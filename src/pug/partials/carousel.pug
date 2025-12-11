@@ -1,0 +1,32 @@
+#carousel.carousel.slide(data-ride="carousel", data-pause="false")
+
+  //- INDICATORS
+  ol.carousel-indicators
+    li(data-target="#carousel", data-slide-to="0").active
+    li(data-target="#carousel", data-slide-to="1")
+    li(data-target="#carousel", data-slide-to="2")
+    li(data-target="#carousel", data-slide-to="3")
+    li(data-target="#carousel", data-slide-to="4")
+
+  //- SLIDE IMAGES
+  .carousel-inner
+    .carousel-item.active
+      img(src="./site_img/slide_1.jpg", alt="first slide").d-block.w-100
+    .carousel-item
+      img(src="./site_img/slide_2.jpg", alt="second slide").d-block.w-100
+    .carousel-item
+      img(src="./site_img/slide_3.jpg", alt="third slide").d-block.w-100
+    .carousel-item
+      img(src="./site_img/slide_4.jpg", alt="third slide").d-block.w-100
+    .carousel-item
+      img(src="./site_img/slide_5.jpg", alt="third slide").d-block.w-100
+
+  //- CONTROLS
+  a(href="#carousel", role="button", data-slide="prev").carousel-control-prev
+    //- span(aria-hidden="true").carousel-control-prev-icon
+    i(style="color:#117561;").fas.fa-angle-left.fa-6x
+    span.sr-only Previous
+  a(href="#carousel", role="button", data-slide="next").carousel-control-next
+    //- span(aria-hidden="true").carousel-control-next-icon
+    i(style="color:#117561;").fas.fa-angle-right.fa-6x
+    span.sr-only Next

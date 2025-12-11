@@ -1,0 +1,53 @@
+.hero
+  width: 100%
+  background: url('./site_img/pattern.png')
+  background-attachment: fixed
+
+  @media screen and (max-width: 768px)
+    background-attachment: scroll
+
+  .hero__container
+    width: 1000px
+    margin: 0 auto
+    padding: 95px 0 0 0
+
+    @media screen and (max-width: 768px)
+      width: auto
+      margin: 0
+      padding: 50px 0
+
+    .hero-image
+      margin: 140px 0 0 0
+      width: 80%
+      height: 465px
+      background: url('./site_img/hero_image.png') no-repeat
+      background-size: contain
+      float: right
+
+      @media screen and (max-width: 768px)
+        display: none
+
+    .hero-text
+      position: absolute
+      margin: 50px 0 0 0
+
+      @media screen and (max-width: 768px)
+        position: static
+        margin: 0
+        text-align: center
+        padding: 0 25px
+
+      h1
+        font-family: 'Roboto Condensed', sans-serif
+        font-weight: bold
+        font-size: 5em
+        text-transform: uppercase
+        width: 500px
+        line-height: 1em
+        margin: 0 0 10px 0
+        color: #117561
+
+        @media screen and (max-width: 768px)
+          font-size: 4em
+          width: auto
+          margin: 0 0 20px 0

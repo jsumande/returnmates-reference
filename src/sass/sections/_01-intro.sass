@@ -1,0 +1,74 @@
+section
+  .intro-section
+    width: 90%
+    margin: 0 auto
+    padding: 25px 0 70px 0
+    background: white
+    position: relative
+    top: -25px
+
+    @media screen and (max-width: 768px)
+      width: auto
+      padding: 0px 0 70px 0
+      position: static
+
+    .active-employees
+      p
+        margin: 0 25px !important
+
+    .years-of-service,
+    .active-employees,
+    .countries-served
+      width: calc(100% / 3)
+      float: left
+
+      @media screen and (max-width: 768px)
+        width: auto
+        float: none
+
+      h1
+        margin: 0
+        text-transform: uppercase
+        text-align: center
+        font-size: 2.15em
+        font-family: 'Roboto Condensed', sans-serif
+
+        .over,
+        .no,
+        .text
+          display: block !important
+
+        .over
+          position: absolute
+          font-size: .65em
+          color: #505050
+          top: 70px
+          margin: 0 0 0 115px
+          font-family: 'Roboto', sans-serif
+
+          @media screen and (max-width: 768px)
+            position: relative
+            margin: 0 0 0 25px
+            text-align: left
+
+        .no
+          font-size: 6.5em
+          color: rgba(72,136,123,.4)
+
+
+        .text
+          position: relative
+          top: -125px
+
+          @media screen and (max-width: 768px)
+            top: -125px
+
+      p
+        font-family: 'Roboto', sans-serif
+        font-size: 1.1em
+        line-height: 1.75em
+        text-align: left
+        margin: 0 50px
+
+        @media screen and (max-width: 768px)
+          margin: 0 25px

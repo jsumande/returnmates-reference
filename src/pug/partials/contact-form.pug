@@ -1,0 +1,10 @@
+.contact-form
+  form(action="mail.php", method="POST")
+    label Name
+      input(type="text", placeholder="Your Name", name="name", required="")        
+    label Email
+      input(type="email", placeholder="Your Email", name="email", required="")        
+    label Message
+      textarea(placeholder="Your Message", name="message", required="")        
+    button(type="submit", name="submit", id="submit") send
+    #captcha.g-recaptcha(data-sitekey="6LcHFisUAAAAAIikrZ8ZegVbbPAB7P5Vsyh6FJ6k")
